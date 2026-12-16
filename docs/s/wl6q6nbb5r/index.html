@@ -1,0 +1,1640 @@
+<!DOCTYPE html>
+<html lang="ko" data-rev="1797416887262">
+<head>
+<meta charset="utf-8">
+<script src="https://kiana-park.github.io/assets/js/pdf.js" defer></script>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="주식회사 이아 양설화, A2 성과 포스터">
+<title>주식회사 이아 양설화, A2 성과 포스터</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<!-- 디자인별 글꼴. 글자 범위별로 나뉘어 있어 화면에 쓰인 글꼴만 내려받는다 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gothic+A1:wght@400;500;700;800;900&family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Hahmlet:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Jua&family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap">
+<style>
+/* Hallmark · shape: kept · genre: editorial · theme: ten, one a design (Ink, Grid, Kiln, Newsprint, Almanac, Carnival, Hum, Loom, Riso, Blueprint; by hand, deal: manual) · redesign: restyle
+ * hero: kept · nav: kept · footer: kept · imagery: the product (screenshots the presenter adds) · signature: one poster, ten papers
+ * axes: per design · posture: per design · contrast: pass · fold: n/a (A2 print, 420 x 594 mm) · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E3 S4 R4 V4 · weakest: E, the editor bar is plain tool chrome and stays out of the print */
+/* Hallmark · waive 37 · ten themes in one file, one shown at a time · each theme keeps to two families and the reader never sees two themes together */
+/* Hallmark · waive 38iii · h1 .hl in designs 1, 3 and 5; out of register in design 9 as Riso names · the author marks the words that carry the poster's one claim, read from three metres */
+/* Hallmark · waive 24b · sizes in mm and pt for a 420 x 594 mm print sheet · a 4px screen scale does not apply to print; the editor bar keeps its compact tool spacing */
+/* ── A2 성과 포스터 (420 × 594 mm, 세로) ─────────────────────────────
+   포스터 안의 크기는 mm/pt 로 적는다. 인쇄하면 그대로 A2 한 장이 되고,
+   화면에서는 아래 스크립트가 창 너비에 맞춰 줄여서 보여 준다.
+   배치는 그리드 영역(top·team·h1·lead·stats·shots·cols·next·foot)으로 잡는다.
+   디자인 10종은 .poster[data-design="N"] 의 토큰 구획(종이·잉크·글꼴·모서리·그림자)과 배치 규칙이다.
+   색과 글꼴은 모두 토큰을 거친다. 강조색(--accent)만 사용자가 고른다. */
+:root{
+  --accent:#6741d9;
+  --on-accent:oklch(99.2% .004 100);
+  --f-sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  --f-gothic:"Gothic A1","Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --f-hahmlet:"Hahmlet","Noto Serif KR",AppleMyungjo,Batang,serif;
+  --f-serif:"Noto Serif KR","Nanum Myeongjo",AppleMyungjo,Batang,serif;
+  --f-batang:"Gowun Batang","Noto Serif KR",AppleMyungjo,Batang,serif;
+  --f-black:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif;
+  --f-round:"Jua","Pretendard Variable",Pretendard,sans-serif;
+  --f-dodum:"Gowun Dodum","Pretendard Variable",Pretendard,sans-serif;
+  --f-plex:"IBM Plex Sans KR","Pretendard Variable",Pretendard,sans-serif;
+  --f-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --font:var(--f-sans);
+  /* 기본 팔레트: 디자인 10종의 종이·잉크·선 색. 디자인 구획은 이 이름으로만 색을 쓴다 */
+  --k-1:oklch(99.5% .003 100);--k-2:oklch(97% .004 100);--k-3:oklch(95.5% .005 100);--k-4:oklch(16% .005 100);--k-5:oklch(28% .005 100);--k-6:oklch(44% .005 100);
+  --k-7:oklch(60% .005 100);--k-8:oklch(89% .004 100);--k-9:oklch(99.2% .004 100);--k-10:oklch(17% .006 260);--k-11:oklch(20% .014 255 / .22);--k-12:oklch(97.5% .005 90);
+  --k-13:oklch(94.2% .006 90);--k-14:oklch(19% .022 266);--k-15:oklch(31% .02 266);--k-16:oklch(47% .016 266);--k-17:oklch(60% .014 266);--k-18:oklch(13% .012 40);
+  --k-19:oklch(17.5% .016 40);--k-20:oklch(94% .02 80);--k-21:oklch(84% .025 70);--k-22:oklch(72% .03 60);--k-23:oklch(58% .03 60);--k-24:oklch(96% .01 80 / .16);
+  --k-25:oklch(96% .04 85);--k-26:oklch(94% .011 92);--k-27:oklch(90.5% .015 88);--k-28:oklch(17% .012 60);--k-29:oklch(27% .012 58);--k-30:oklch(46% .014 60);
+  --k-31:oklch(58% .014 60);--k-32:oklch(68% .016 75);--k-33:oklch(34% .012 60);--k-34:oklch(34% .03 250);--k-35:oklch(96% .008 240);--k-36:oklch(92.5% .01 240);
+  --k-37:oklch(29% .03 250);--k-38:oklch(21% .03 255);--k-39:oklch(30% .028 255);--k-40:oklch(45% .024 255);--k-41:oklch(58% .02 255);--k-42:oklch(80% .014 245);
+  --k-43:oklch(95% .01 240);--k-44:oklch(82% .02 245);--k-45:oklch(72% .02 245);--k-46:oklch(95% .01 240 / .28);--k-47:oklch(95% .01 240 / .5);--k-48:oklch(95.5% .03 90);
+  --k-49:oklch(18% .035 30);--k-50:oklch(26% .035 30);--k-51:oklch(38% .035 30);--k-52:oklch(52% .03 30);--k-53:oklch(96.5% .016 95);--k-54:oklch(98.8% .007 95);
+  --k-55:oklch(20% .014 255);--k-56:oklch(29% .014 255);--k-57:oklch(45% .014 255);--k-58:oklch(60% .014 255);--k-59:oklch(87% .016 95);--k-60:oklch(20% .014 255 / .07);
+  --k-61:oklch(20% .014 255 / .26);--k-62:oklch(95.5% .014 85);--k-63:oklch(92% .022 84);--k-64:oklch(21% .012 60);--k-65:oklch(31% .012 60);--k-66:oklch(46% .014 62);
+  --k-67:oklch(58% .014 62);--k-68:oklch(83% .022 84);--k-69:oklch(38% .165 265);--k-70:oklch(97% .011 90);--k-71:oklch(43% .15 265);--k-72:oklch(49% .115 265);
+  --k-73:oklch(62% .08 265);--k-74:oklch(85% .045 265);--k-75:oklch(19% .05 256);--k-76:oklch(8% .02 256);--k-77:oklch(97% .012 240);--k-78:oklch(91% .022 242);
+  --k-79:oklch(84% .03 244);--k-80:oklch(74% .035 246);--k-81:oklch(96% .012 240 / .8);--k-82:oklch(96% .012 240 / .34);--k-83:oklch(97% .01 240 / .08);--k-84:oklch(97% .01 240 / .17);
+  /* 편집 막대(화면 전용) 색 */
+  --ui-desk:oklch(87% .008 255);--ui-ink:oklch(20% .012 260);--ui-hi:oklch(99.2% .004 100);
+  --ui-scrim:oklch(19% .012 260 / .82);--ui-scrim-2:oklch(19% .012 260 / .96);
+  --ui-1:#161a21;--ui-2:#e8eaee;--ui-3:rgba(0,0,0,.22);--ui-4:#c3c8d1;--ui-5:#2b313c;--ui-6:#ffd08a;--ui-7:#39404d;--ui-8:#222833;--ui-9:#2c3442;--ui-10:rgba(0,0,0,.25);--ui-11:#aab1bd;--ui-12:#8ab4ff;--ui-13:#323a47;--ui-14:#414a59;--ui-15:#384253;--ui-16:#b4232c;--ui-17:#14171c;--ui-18:rgba(0,0,0,.3);--ui-19:#59606c;--ui-20:#f3f4f6;--ui-21:#2b3038;--ui-22:#e9ebef;--ui-23:rgba(20,25,35,.14);--ui-24:rgba(20,25,35,.18);--ui-25:#c9ced6;--ui-26:rgba(18,22,29,.94);--ui-27:rgba(0,0,0,.28);--ui-28:#1a73e8;--ui-29:#ff9d9d;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{background:var(--ui-desk)}
+body{margin:0;font-family:var(--font);color:var(--ui-ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-font-smoothing:antialiased}
+
+/* 편집 막대 (화면 전용) */
+.bar{position:sticky;top:0;z-index:50;background:var(--ui-1);color:var(--ui-2);font-size:14px;line-height:1.3;box-shadow:0 2px 14px var(--ui-3)}
+.bar-in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:10px 16px;max-width:1400px;margin:0 auto;position:relative}
+.bar-title{font-weight:700;margin-right:6px;white-space:nowrap}
+.bar-step{display:inline-flex;align-items:center;gap:7px;color:var(--ui-4);white-space:nowrap}
+.bar i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;border-radius:50%;background:var(--ui-5);color:var(--ui-hi);font-size:11.5px;font-weight:700;flex:none}
+.bar em{font-style:normal;color:var(--ui-6);font-weight:600}
+.bar button{font:inherit;font-weight:600;display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:8px;border:1px solid var(--ui-7);background:var(--ui-8);color:var(--ui-hi);cursor:pointer;white-space:nowrap}
+.bar button:hover{background:var(--ui-9)}
+.bar button.primary{background:var(--accent);border-color:transparent;color:var(--on-accent)}
+.bar button.primary i{background:var(--ui-10)}
+.bar button.on{background:var(--ui-hi);color:var(--ui-1);border-color:var(--ui-hi)}
+.bar button.on i{background:var(--ui-1)}
+.bar button.ghost{background:transparent;border-color:transparent;color:var(--ui-11);font-weight:500;padding:7px 8px}
+.bar button.ghost:hover{color:var(--ui-hi)}
+.bar button:disabled{opacity:.45;cursor:not-allowed;background:transparent;color:var(--ui-11)}
+.bar button:active:not(:disabled),.pop button:active,.sel-tools button:active{transform:translateY(1px)}
+:focus-visible{outline:2px solid var(--ui-12);outline-offset:2px}
+.poster :focus-visible{outline:.6mm solid var(--accent);outline-offset:.6mm}
+.bar .dot{width:14px;height:14px;border-radius:50%;background:var(--accent);border:2px solid var(--ui-hi);flex:none}
+.bar-sp{flex:1}
+.bar-sub{background:var(--ui-8);border-top:1px solid var(--ui-13)}
+.bar-sub[hidden],.bar-warn[hidden],.pop[hidden],.selbox[hidden]{display:none}
+.bar-sub .bar-in{padding:7px 16px}
+.bar-sub .tip{color:var(--ui-4)}
+.bar-sub button{padding:5px 11px;background:var(--ui-9);border-color:var(--ui-14)}
+.bar-sub button:hover{background:var(--ui-15)}
+.bar-warn{background:var(--ui-16);color:var(--ui-hi);font-weight:600;text-align:center;padding:7px 16px}
+.pop{position:absolute;top:calc(100% + 6px);left:16px;z-index:55;background:var(--ui-hi);color:var(--ui-17);border-radius:12px;padding:14px;box-shadow:0 12px 40px var(--ui-18);max-width:calc(100vw - 32px)}
+.pop h4{margin:0 0 10px;font-size:13px;font-weight:700;color:var(--ui-19)}
+.designs{display:grid;grid-template-columns:repeat(5,92px);gap:10px}
+.designs button,.layouts button{flex-direction:column;gap:6px;padding:7px 6px 8px;background:var(--ui-20);border:2px solid transparent;color:var(--ui-21);font-size:12.5px;font-weight:600;white-space:normal;line-height:1.25}
+.designs button:hover,.layouts button:hover{background:var(--ui-22)}
+.designs button.on,.layouts button.on{border-color:var(--accent);background:var(--ui-hi);color:var(--ui-17)}
+.copies{display:grid;gap:8px;width:min(440px,calc(100vw - 60px))}
+.copies button{display:grid;gap:3px;justify-items:start;text-align:left;white-space:normal;height:auto;padding:10px 12px;line-height:1.35;background:var(--ui-20);border:2px solid transparent;color:var(--ui-21)}
+.copies button:hover{background:var(--ui-22)}
+.copies button.on{border-color:var(--accent);background:var(--ui-hi);color:var(--ui-17)}
+.copies b{font-size:13.5px;font-weight:700;color:var(--ui-17)}
+.copies span{font-size:13px;font-weight:600}
+.copies small{font-size:12px;font-weight:500;color:var(--ui-19)}
+.layouts{display:grid;gap:8px}
+.layouts .lg{display:flex;align-items:stretch;gap:8px}
+.layouts .lg>b{flex:0 0 30px;align-self:center;font-size:12.5px;font-weight:700;color:var(--ui-19)}
+.layouts button{width:92px;font-size:12px}
+.layouts button:disabled{background:transparent}
+.layouts svg{width:100%;height:auto;display:block;color:var(--ui-21)}
+.layouts button.on svg{color:var(--accent)}
+.designs svg{width:100%;height:auto;display:block;border-radius:3px;box-shadow:0 0 0 1px var(--ui-23)}
+.swatches{display:grid;grid-template-columns:repeat(6,34px);gap:9px}
+.swatches button{width:34px;height:34px;padding:0;border-radius:50%;border:3px solid var(--ui-hi);box-shadow:0 0 0 1px var(--ui-24)}
+.swatches button.on{box-shadow:0 0 0 3px var(--ui-17)}
+.pop label{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:13px;font-weight:600;color:var(--ui-21)}
+.pop input[type=color]{width:44px;height:30px;padding:0;border:1px solid var(--ui-25);border-radius:6px;background:var(--ui-hi);cursor:pointer}
+.wrap{padding:16px;overflow-x:auto}
+.stage{margin:0 auto;position:relative}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:60;max-width:min(92vw,560px);background:var(--ui-26);color:var(--ui-hi);font-size:14px;line-height:1.5;padding:11px 16px;border-radius:10px;box-shadow:0 8px 28px var(--ui-27);opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:1}
+
+/* 선택 틀 (화면 전용, 포스터 바깥에 그린다) */
+.selbox{position:absolute;z-index:40;border:1.5px solid var(--ui-28);pointer-events:none}
+.selbox .h{position:absolute;width:12px;height:12px;margin:-7px 0 0 -7px;background:var(--ui-hi);border:2px solid var(--ui-28);border-radius:3px;pointer-events:auto;touch-action:none}
+.h[data-h="nw"]{left:0;top:0;cursor:nwse-resize}.h[data-h="n"]{left:50%;top:0;cursor:ns-resize}.h[data-h="ne"]{left:100%;top:0;cursor:nesw-resize}
+.h[data-h="w"]{left:0;top:50%;cursor:ew-resize}.h[data-h="e"]{left:100%;top:50%;cursor:ew-resize}
+.h[data-h="sw"]{left:0;top:100%;cursor:nesw-resize}.h[data-h="s"]{left:50%;top:100%;cursor:ns-resize}.h[data-h="se"]{left:100%;top:100%;cursor:nwse-resize}
+.selbox .h[data-h="n"],.selbox .h[data-h="s"],.selbox .h[data-h="w"],.selbox .h[data-h="e"]{border-radius:50%}
+.selbox[data-kind="img"] .h[data-h="n"],.selbox[data-kind="img"] .h[data-h="s"]{display:none}   /* 그림은 비율을 지킨다 */
+.selbox.short .h[data-h="w"]{left:-13px}.selbox.short .h[data-h="e"]{left:calc(100% + 13px)}
+.selbox.narrow .h[data-h="n"]{top:-13px}.selbox.narrow .h[data-h="s"]{top:calc(100% + 13px)}
+.sel-tools{position:absolute;left:0;top:-42px;display:flex;gap:3px;padding:4px;border-radius:9px;background:var(--ui-1);box-shadow:0 6px 20px var(--ui-18);pointer-events:auto;white-space:nowrap;font-size:13px}
+.sel-tools button{display:none;font:inherit;font-weight:600;padding:5px 9px;border:0;border-radius:6px;background:transparent;color:var(--ui-2);cursor:pointer}
+.sel-tools button:hover{background:var(--ui-9)}
+.sel-tools button.warn{color:var(--ui-29)}
+.selbox[data-kind="block"] button[data-for~="block"],.selbox[data-kind="text"] button[data-for~="text"],.selbox[data-kind="img"] button[data-for~="img"]{display:inline-flex}
+
+/* 포스터 */
+.poster{
+  /* 토큰: 디자인 1 (Hallmark 테마 Ink). 다른 디자인은 아래 .poster[data-design="N"] 토큰 구획에서 이 값을 바꾼다 */
+  --paper:var(--k-1);--card:var(--k-2);--slot:var(--k-3);
+  --ink:var(--k-4);--text:var(--k-5);--muted:var(--k-6);--faint:var(--k-7);
+  --line:var(--k-8);--rule:var(--ink);
+  --white:var(--k-9);--black:var(--k-10);--shade:var(--k-11);
+  --hl:var(--accent);--accent-soft:color-mix(in oklab,var(--accent) 10%,var(--paper));
+  --f-display:var(--f-sans);--f-body:var(--f-sans);--f-fig:var(--f-display);--f-strong:var(--f-body);
+  --w-display:700;--w-head:700;--w-fig:700;--w-strong:700;--track:-.04em;--lh-display:1.14;--fs-h1:80pt;
+  --r-card:3mm;--r-shot:3mm;--bw:.3mm;--shadow:none;--pad:17mm;--mast-rule:.3mm solid var(--rule);
+  width:420mm;height:594mm;position:relative;overflow:hidden;isolation:isolate;background:var(--paper);color:var(--ink);font-family:var(--f-body);transform-origin:0 0;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto auto auto 1fr auto auto auto;
+  grid-template-areas:"team top" "h1 h1" "lead lead" "stats stats" "shots shots" "cols cols" "next next" "foot foot";
+  padding:0 var(--pad) 10mm;box-shadow:0 10px 40px var(--shade);word-break:keep-all}
+.poster>*{min-width:0}
+.poster::before{content:"";position:absolute;left:0;right:0;top:0;height:2.5mm;background:var(--accent)}
+.top{grid-area:top}.team{grid-area:team}h1{grid-area:h1}.lead{grid-area:lead}.stats{grid-area:stats}.shots{grid-area:shots}.cols{grid-area:cols}.next{grid-area:next}.foot{grid-area:foot}
+[data-move]{transform-origin:0 0}
+h1,.lead{justify-self:start}   /* 선택 틀이 글 길이에 맞게 잡히도록 */
+[data-hidden],[data-off]{display:none!important}
+
+/* 머리줄: 왼쪽에 팀 이름(이름판), 오른쪽에 사업명과 발표자 */
+.team,.top{margin-top:13mm;padding-bottom:4.5mm;border-bottom:var(--mast-rule)}
+.team{display:flex;align-items:flex-end;gap:4.5mm;font-family:var(--f-display);font-size:26pt;line-height:1.15;font-weight:var(--w-head);color:var(--ink);letter-spacing:-.02em}
+.team span+span{padding-bottom:.6mm;font-family:var(--f-body);font-size:17pt;font-weight:500;color:var(--muted);letter-spacing:-.01em}
+.top{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-end;gap:.8mm;font-size:14pt;line-height:1.3;font-weight:500;color:var(--muted);text-align:right}
+.top .who{display:flex;gap:2.4mm}
+.top b{color:var(--ink);font-weight:var(--w-strong)}
+.top .badge{color:var(--ink);font-weight:var(--w-strong)}
+h1{margin:11mm 0 0;min-width:0;font-family:var(--f-display);font-size:var(--fs-h1);line-height:var(--lh-display);font-weight:var(--w-display);letter-spacing:var(--track);white-space:pre-wrap;overflow-wrap:break-word}
+h1 .hl{color:var(--hl)}
+.lead{margin:7mm 0 0;max-width:356mm;font-size:24.5pt;line-height:1.46;font-weight:400;color:var(--text);letter-spacing:-.018em}
+.lead b{font-family:var(--f-strong);color:var(--ink);font-weight:var(--w-strong)}
+
+.stats{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:5mm;margin-top:11mm}
+.stat{background:var(--card);border:var(--bw) solid var(--line);border-radius:var(--r-card);padding:6mm 7mm 6.5mm;box-shadow:var(--shadow)}
+.stat strong{display:block;font-family:var(--f-fig);font-size:44pt;line-height:1.12;font-weight:var(--w-fig);letter-spacing:-.035em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stat strong small{font-size:21pt;font-weight:inherit;margin-left:1.2mm;letter-spacing:-.02em}
+.stat>span{display:block;margin-top:2mm;font-size:17pt;line-height:1.36;font-weight:500;color:var(--muted);letter-spacing:-.012em}
+.stat:first-child{background:var(--accent);border-color:transparent;color:var(--on-accent)}
+.stat:first-child>span{color:color-mix(in oklab,var(--on-accent) 90%,transparent)}
+
+/* 스크린샷 칸 */
+.shots{min-height:118mm;display:grid;gap:5mm 5.5mm;margin-top:10mm}
+/* 이미지 배치: 칸은 늘 4개를 만들어 두고, 배치가 정한 장수만 보인다(나머지는 data-off). 페이지의 ‘이미지 배치’ 탭이 이 클래스를 바꾼다 */
+.shots.solo{grid-template-columns:minmax(0,1fr)}
+.shots.duo{grid-template-columns:repeat(2,minmax(0,1fr))}
+.shots.side{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)}
+.shots.hero-2{grid-template-columns:minmax(0,2.05fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr)}
+.shots.hero-2 .shot:first-child{grid-row:1/3}
+.shots.trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+.shots.top-2{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1.7fr) minmax(0,1fr)}
+.shots.quad{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr) minmax(0,1fr)}
+.shots.phones{grid-template-columns:repeat(4,minmax(0,1fr))}
+.shots.hero-3{grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);grid-template-rows:repeat(3,minmax(0,1fr))}
+.shots.hero-3 .shot:first-child{grid-row:1/4}
+.shots.top-3{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1.7fr) minmax(0,1fr)}
+.shots:is(.top-2,.top-3) .shot:first-child{grid-column:1/-1}
+.shot{margin:0;min-width:0;min-height:0;display:flex;flex-direction:column}
+.shot-frame{flex:1 1 0;min-height:0;position:relative;overflow:hidden;border-radius:var(--r-shot);background:var(--slot);border:var(--bw) solid var(--line);box-shadow:var(--shadow)}
+.shot-img{position:absolute;inset:0;width:100%;height:100%;display:none;object-fit:cover;object-position:top center}
+.shot[data-fit="contain"] .shot-img{object-fit:contain;object-position:center}
+.shot.has-img .shot-img{display:block}
+.shot.has-img .shot-empty{display:none}
+.shot-empty{position:absolute;inset:2.2mm;border:.55mm dashed var(--faint);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.8mm;padding:5mm;text-align:center;color:var(--muted);cursor:pointer}
+.shot-empty:hover,.shot.drag .shot-empty{border-color:var(--accent);background:color-mix(in oklab,var(--accent) 10%,transparent)}
+.shot-empty .plus{font-size:30pt;font-weight:400;color:var(--ink);line-height:1}
+.shot-empty strong{font-size:19pt;font-weight:var(--w-strong);color:var(--ink);letter-spacing:-.02em;margin-top:1mm}
+.shot-empty span{font-size:14pt;line-height:1.4;max-width:92%}
+.shot-empty em{font-style:normal;font-size:11.5pt;color:var(--muted);margin-top:1mm}
+.shot-tools{position:absolute;right:2.5mm;top:2.5mm;display:none;gap:1.5mm}
+.shot.has-img:hover .shot-tools{display:flex}
+.shot-tools button{font:inherit;font-size:11.5pt;font-weight:600;padding:1.6mm 3mm;border:0;border-radius:2mm;background:var(--ui-scrim);color:var(--ui-hi);cursor:pointer}
+.shot-tools button:hover{background:var(--ui-scrim-2)}
+figcaption{margin-top:2.6mm;font-size:15pt;line-height:1.38;font-weight:500;color:var(--muted);letter-spacing:-.012em}
+figcaption b{display:none}
+figcaption [data-edit]:empty::before{content:"설명을 적어 주세요 (글·배치 수정)";opacity:.55}
+.bare figcaption:has([data-edit]:empty){display:none}
+
+/* 본문 3단 */
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9mm;margin-top:11mm}
+.col h2{margin:0;padding-bottom:3mm;border-bottom:.7mm solid var(--rule);display:flex;align-items:baseline;gap:3mm;font-family:var(--f-display);font-size:28pt;line-height:1.2;font-weight:var(--w-head);letter-spacing:-.028em}
+.col h2 i{display:none;font-style:normal;font-variant-numeric:tabular-nums}
+.col ul{list-style:none;margin:5mm 0 0;padding:0;display:flex;flex-direction:column;gap:4.6mm}
+.col li{font-size:19.5pt;line-height:1.48;color:var(--text);letter-spacing:-.014em}
+.col li b{display:block;margin-bottom:.8mm;font-family:var(--f-strong);font-size:22pt;line-height:1.36;font-weight:var(--w-strong);color:var(--ink);letter-spacing:-.022em}
+
+/* 다음 단계(내용이 있을 때만) · 바닥글 */
+.next{margin-top:10mm;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:9mm;background:var(--ink);color:var(--paper);border-radius:var(--r-card);padding:7mm 8mm}
+.next h3{margin:0;font-family:var(--f-display);font-size:22pt;font-weight:var(--w-head);letter-spacing:-.02em;white-space:nowrap}
+.next h3 small{display:none}
+.next ol{list-style:none;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6.5mm}
+.next li{font-size:17.5pt;line-height:1.4;color:color-mix(in oklab,var(--paper) 92%,transparent);letter-spacing:-.012em}
+.foot{margin-top:6.5mm;display:flex;justify-content:space-between;gap:10mm;font-size:13.5pt;font-weight:500;color:var(--muted);letter-spacing:-.005em}
+
+/* 새로 넣은 글상자 · 그림 */
+.tbox{position:absolute;z-index:5;margin:0;padding:1.5mm 2mm;min-height:1.4em;font-size:24pt;line-height:1.4;font-weight:500;letter-spacing:-.018em;color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}
+.tbox[data-bold]{font-family:var(--f-strong);font-weight:var(--w-strong)}
+.tbox[data-align="center"]{text-align:center}
+.tbox[data-align="right"]{text-align:right}
+.tbox[data-look="2"]{color:var(--accent)}
+.tbox[data-look="3"]{color:var(--white)}
+.tbox[data-look="4"]{background:var(--accent);color:var(--on-accent);padding:3mm 5mm}
+.tbox[data-look="5"]{background:var(--black);color:var(--white);padding:3mm 5mm}
+.tbox[data-look="6"]{background:var(--white);color:var(--black);border:.3mm solid var(--line);padding:3mm 5mm}
+.ibox{position:absolute;z-index:4;margin:0}
+.ibox img{display:block;width:100%;height:auto;pointer-events:none}
+
+/* 다음 단계 칸이 없을 때(기본): 남는 높이를 본문 글자에 쓴다. :where 로 우선순위를 낮춰 디자인별 규칙이 이긴다 */
+.poster:where(:not(:has(.next))) .shots.hero-2{grid-template-columns:minmax(0,2.3fr) minmax(0,1fr)}
+.poster:where(:not(:has(.next))) .cols{margin-top:12mm}
+.poster:where(:not(:has(.next))) .col h2{font-size:30pt}
+.poster:where(:not(:has(.next))) .col li{font-size:21pt}
+.poster:where(:not(:has(.next))) .col li b{font-size:23.5pt}
+.poster:where(:not(:has(.next))) .foot{margin-top:9mm}
+[data-move][style*="width"]{max-width:none}
+
+/* ── 디자인 1: 기본 (Ink) ── 흰 종이, 색 없는 검정, 가는 선. 강조색은 숫자 카드 하나와 제목의 강조 낱말에만 */
+.poster[data-design="1"] .col:last-child h2{border-bottom-color:var(--accent)}
+
+/* ── 디자인 2: 색 머리띠 (Grid) ── 선 없이 색 면과 종이 단차로만 나눈다. 모서리는 전부 각지게 */
+.poster[data-design="2"]{--paper:var(--k-12);--card:var(--k-13);--slot:var(--k-13);--ink:var(--k-14);--text:var(--k-15);--muted:var(--k-16);--faint:var(--k-17);--line:transparent;--rule:transparent;--hl:currentColor;
+  --f-display:var(--f-gothic);--f-body:var(--f-gothic);--w-display:800;--w-head:800;--w-fig:800;--track:-.05em;--lh-display:1.12;--fs-h1:82pt;--r-card:0mm;--r-shot:0mm;--bw:0mm;--mast-rule:0mm solid transparent}
+.poster[data-design="2"]::before{position:static;height:auto;grid-column:1/-1;grid-row:1/4;margin:0 calc(var(--pad)*-1) -11mm}
+.poster[data-design="2"] :is(.team,.team span+span,.top,.top b,.top .badge,h1,.lead,.lead b){color:var(--on-accent)}
+.poster[data-design="2"] .team,.poster[data-design="2"] .top{margin-top:15mm;padding-bottom:0}
+.poster[data-design="2"] h1{margin-top:13mm}
+.poster[data-design="2"] .stats{margin-top:21mm;gap:4mm}
+.poster[data-design="2"] .stat:first-child{background:var(--ink);color:var(--paper)}
+.poster[data-design="2"] .stat:first-child>span{color:color-mix(in oklab,var(--paper) 88%,transparent)}
+.poster[data-design="2"] .shots{gap:4mm}
+.poster[data-design="2"] .cols{gap:4mm}
+.poster[data-design="2"] .col{background:var(--card);padding:7mm 7mm 8mm}
+.poster[data-design="2"] .col h2{padding-bottom:0}
+.poster[data-design="2"] .col li{font-size:19.5pt}
+.poster[data-design="2"] .col li b{font-size:22pt}
+
+/* ── 디자인 3: 어두운 바탕 (Kiln) ── 따뜻한 검정, 크림색 글자, 부리 있는 제목. 숫자는 카드 없이 크게 */
+.poster[data-design="3"]{--paper:var(--k-18);--card:var(--k-19);--slot:var(--k-19);--ink:var(--k-20);--text:var(--k-21);--muted:var(--k-22);--faint:var(--k-23);--line:var(--k-24);--rule:var(--k-24);--hl:color-mix(in oklab,var(--accent) 60%,var(--k-25));
+  --f-display:var(--f-hahmlet);--f-fig:var(--f-hahmlet);--w-display:500;--w-head:600;--w-fig:500;--track:-.045em;--lh-display:1.2;--fs-h1:74pt;--r-card:4mm;--r-shot:6mm;
+  grid-template-rows:auto auto auto 1fr auto auto auto auto;
+  grid-template-areas:"team top" "h1 h1" "lead lead" "shots shots" "stats stats" "cols cols" "next next" "foot foot"}
+.poster[data-design="3"]::before{display:none}
+.poster[data-design="3"] .stats{margin-top:9mm;gap:0;border-top:var(--bw) solid var(--rule);border-bottom:var(--bw) solid var(--rule)}
+.poster[data-design="3"] .stat{display:flex;align-items:baseline;gap:5mm;background:none;border:0;border-radius:0;padding:5mm 7mm 5.5mm 0}
+.poster[data-design="3"] .stat+.stat{padding-left:7mm;border-left:var(--bw) solid var(--rule)}
+.poster[data-design="3"] .stat strong{font-size:58pt;line-height:1.05}
+.poster[data-design="3"] .stat strong small{font-size:22pt}
+.poster[data-design="3"] .stat>span{margin-top:0}
+.poster[data-design="3"] .stat:first-child{color:var(--hl)}
+.poster[data-design="3"] .stat:first-child>span{color:var(--muted)}
+.poster[data-design="3"] .cols{margin-top:9mm}
+.poster[data-design="3"] .col h2{border-bottom:0;padding-bottom:0}
+.poster[data-design="3"] .col ul{margin-top:3.5mm}
+.poster[data-design="3"] .col li{font-size:19.5pt}
+.poster[data-design="3"] .col li b{font-size:22pt}
+
+/* ── 디자인 4: 신문 (Newsprint) ── 신문 용지, 이름판과 겹선, 상자 없이 선만. 숫자는 고딕 */
+.poster[data-design="4"]{--paper:var(--k-26);--card:var(--k-27);--slot:var(--k-27);--ink:var(--k-28);--text:var(--k-29);--muted:var(--k-30);--faint:var(--k-31);--line:var(--k-32);--rule:var(--k-33);--hl:currentColor;
+  --f-display:var(--f-serif);--f-body:var(--f-serif);--f-fig:var(--f-sans);--w-display:900;--w-head:900;--w-fig:600;--w-strong:700;--track:-.055em;--lh-display:1.2;--fs-h1:68pt;--r-card:0mm;--r-shot:0mm;
+  grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);column-gap:11mm;grid-template-rows:auto auto auto auto 1fr auto auto auto;
+  grid-template-areas:"top top" "team team" "h1 h1" "lead stats" "shots shots" "cols cols" "next next" "foot foot"}
+.poster[data-design="4"]::before{display:none}
+.poster[data-design="4"] .top{flex-direction:row;justify-content:space-between;align-items:baseline;margin-top:11mm;padding-bottom:2.6mm;border-bottom:.3mm solid var(--line);text-align:left}
+.poster[data-design="4"] .team{justify-content:center;align-items:baseline;gap:6mm;margin-top:4mm;padding-bottom:4mm;border-bottom:1.1mm double var(--rule);font-size:38pt;letter-spacing:-.04em}
+.poster[data-design="4"] .team span+span{font-size:16pt;font-weight:500}
+.poster[data-design="4"] h1{margin-top:9mm}
+.poster[data-design="4"] .lead{margin-top:7mm;font-size:21pt;line-height:1.62;letter-spacing:-.03em}
+.poster[data-design="4"] .stats{grid-auto-flow:row;align-self:start;gap:0;margin-top:7mm;border-top:.3mm solid var(--rule)}
+.poster[data-design="4"] .stat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);align-items:baseline;column-gap:5mm;background:none;border:0;border-bottom:.3mm solid var(--line);border-radius:0;padding:2.4mm 0 2.6mm;color:var(--ink)}
+.poster[data-design="4"] .stat strong{font-size:31pt}
+.poster[data-design="4"] .stat strong small{font-size:15pt}
+.poster[data-design="4"] .stat>span{margin-top:0;font-size:15.5pt}
+.poster[data-design="4"] .stat:first-child strong{color:var(--accent)}
+.poster[data-design="4"] .stat:first-child>span{color:var(--muted)}
+.poster[data-design="4"] .shots{margin-top:9mm}
+.poster[data-design="4"] .shot-frame{border-color:var(--rule)}
+.poster[data-design="4"] .cols{gap:0;margin-top:9mm;padding-top:5.5mm;border-top:1.1mm double var(--rule)}
+.poster[data-design="4"] .col{padding:0 6.5mm}
+.poster[data-design="4"] .col:first-child{padding-left:0}
+.poster[data-design="4"] .col:last-child{padding-right:0}
+.poster[data-design="4"] .col+.col{border-left:.3mm solid var(--line)}
+.poster[data-design="4"] .col h2{border-bottom:0;padding-bottom:0;font-size:27pt;letter-spacing:-.05em}
+.poster[data-design="4"] .col ul{margin-top:3mm;gap:3.8mm}
+.poster[data-design="4"] .col li{font-size:17.5pt;line-height:1.6;letter-spacing:-.035em}
+.poster[data-design="4"] .col li b{font-size:19.5pt;letter-spacing:-.04em}
+.poster[data-design="4"] .foot{padding-top:3mm;border-top:.3mm solid var(--line)}
+
+/* ── 디자인 5: 그림 먼저 (Almanac) ── 짙은 청회색 판지 위에 스크린샷, 그 아래 밝은 인쇄지 한 장. 본문은 명조, 숫자는 고정폭 */
+.poster[data-design="5"]{--stock:var(--k-34);--paper:var(--stock);--sheet:var(--k-35);--card:var(--k-36);--slot:var(--k-37);--ink:var(--k-38);--text:var(--k-39);--muted:var(--k-40);--faint:var(--k-41);--line:var(--k-42);--rule:var(--ink);--hl:var(--accent);
+  --f-body:var(--f-serif);--f-strong:var(--f-sans);--f-fig:var(--f-mono);--w-fig:500;--track:-.042em;--fs-h1:70pt;--r-card:0mm;--r-shot:0mm;
+  grid-template-rows:auto 1fr auto auto auto auto auto auto;
+  grid-template-areas:"team top" "shots shots" "h1 h1" "lead lead" "stats stats" "cols cols" "next next" "foot foot"}
+.poster[data-design="5"]::before{display:none}
+.poster[data-design="5"] :is(.team,.top,.shots,.foot){--ink:var(--k-43);--muted:var(--k-44);--faint:var(--k-45);--line:var(--k-46);--rule:var(--k-47)}
+.poster[data-design="5"] .team,.poster[data-design="5"] .top{font-family:var(--f-sans)}
+.poster[data-design="5"] .shots{min-height:150mm;margin-top:8mm}
+.poster[data-design="5"] h1,.poster[data-design="5"] .lead,.poster[data-design="5"] .stats,.poster[data-design="5"] .cols{justify-self:stretch;max-width:none;margin:0;background:var(--sheet);padding:0 11mm}
+.poster[data-design="5"] h1{margin-top:9mm;padding-top:10mm}
+.poster[data-design="5"] .lead{padding-top:6mm;font-size:22pt;line-height:1.55;letter-spacing:-.03em}
+.poster[data-design="5"] .stats{padding-top:9mm;gap:0}
+.poster[data-design="5"] .stat{background:none;border:0;border-top:1mm solid var(--rule);border-radius:0;padding:3.5mm 6mm 0 0;color:var(--ink)}
+.poster[data-design="5"] .stat strong{font-size:40pt;letter-spacing:-.05em}
+.poster[data-design="5"] .stat strong small{font-family:var(--f-sans);font-weight:600}
+.poster[data-design="5"] .stat>span{font-family:var(--f-sans);color:var(--muted)}
+.poster[data-design="5"] .stat:first-child strong{color:var(--accent)}
+.poster[data-design="5"] .cols{padding-top:9mm;padding-bottom:10mm}
+.poster[data-design="5"] .col h2{border-bottom:.3mm solid var(--line);font-size:26pt}
+.poster[data-design="5"] .col ul{margin-top:4mm;gap:3.6mm}
+.poster[data-design="5"] .col li{font-size:17.5pt;line-height:1.58;letter-spacing:-.03em}
+.poster[data-design="5"] .col li b{font-size:20pt;letter-spacing:-.024em}
+.poster[data-design="5"] .foot{margin-top:6mm;font-family:var(--f-sans)}
+
+/* ── 디자인 6: 굵은 포스터 (Carnival) ── 물든 종이, 굵은 제목, 잉크 테두리와 번지지 않는 각진 그림자. 강조색 면과 잉크 면이 번갈아 나온다 */
+.poster[data-design="6"]{--paper:color-mix(in oklab,var(--accent) 15%,var(--k-48));--card:var(--white);--slot:var(--white);--ink:var(--k-49);--text:var(--k-50);--muted:var(--k-51);--faint:var(--k-52);--line:var(--ink);--rule:var(--ink);--hl:currentColor;
+  --f-display:var(--f-black);--f-fig:var(--f-black);--w-display:400;--w-head:400;--w-fig:400;--track:-.012em;--lh-display:1.17;--fs-h1:74pt;--r-card:.5mm;--r-shot:.5mm;--bw:.7mm;--shadow:1.7mm 1.7mm 0 var(--ink);--mast-rule:.7mm solid var(--ink)}
+.poster[data-design="6"]::before{height:5mm;background:var(--ink)}
+.poster[data-design="6"] .team,.poster[data-design="6"] .top{margin-top:16mm}
+.poster[data-design="6"] .team{font-size:28pt}
+.poster[data-design="6"] h1{margin-top:10mm}
+.poster[data-design="6"] .lead{font-weight:500}
+.poster[data-design="6"] .stats{gap:6.5mm;padding-right:1.7mm;margin-top:10mm}
+.poster[data-design="6"] .stat{padding:4.6mm 7mm 5.4mm}
+.poster[data-design="6"] .stat strong{font-size:40pt}
+.poster[data-design="6"] .stat>span{font-size:16pt}
+.poster[data-design="6"] .stat:first-child{border-color:var(--ink)}
+.poster[data-design="6"] .stat:nth-child(2){background:var(--ink);color:var(--paper)}
+.poster[data-design="6"] .stat:nth-child(2)>span{color:color-mix(in oklab,var(--paper) 88%,transparent)}
+.poster[data-design="6"] .shots{gap:6.5mm 7mm;padding-right:1.7mm}
+.poster[data-design="6"] figcaption{margin-top:4mm}
+.poster[data-design="6"] .cols{grid-template-columns:minmax(0,1fr);gap:0;margin:10mm 1.7mm 0 0;padding:.5mm 8mm;background:var(--card);border:var(--bw) solid var(--ink);border-radius:var(--r-card);box-shadow:var(--shadow)}
+.poster[data-design="6"] .col{display:grid;grid-template-columns:54mm minmax(0,1fr);gap:7mm;padding:5.5mm 0}
+.poster[data-design="6"] .col+.col{border-top:.7mm solid var(--ink)}
+.poster[data-design="6"] .col h2{flex-direction:column;align-items:flex-start;gap:1mm;padding:0;border:0;font-size:22pt;line-height:1.24}
+.poster[data-design="6"] .col h2 i{display:block;font-size:34pt;line-height:1}
+.poster[data-design="6"] .col ul{flex-direction:row;gap:7mm;margin:0}
+.poster[data-design="6"] .col li{flex:1 1 0;min-width:0;font-size:17.5pt;line-height:1.46}
+.poster[data-design="6"] .col li b{font-size:19.5pt}
+.poster[data-design="6"] .foot{margin-top:9mm}
+
+/* ── 디자인 7: 둥근 카드 (Hum) ── 연한 크림 종이, 둥근 글꼴, 부드러운 그림자의 두꺼운 종이 카드. 강조는 형광펜 띠 */
+.poster[data-design="7"]{--paper:color-mix(in oklab,var(--accent) 7%,var(--k-53));--card:var(--k-54);--slot:var(--k-54);--ink:var(--k-55);--text:var(--k-56);--muted:var(--k-57);--faint:var(--k-58);--line:var(--k-59);--rule:var(--line);--hl:currentColor;
+  --f-display:var(--f-round);--f-body:var(--f-dodum);--f-fig:var(--f-round);--f-strong:var(--f-round);--w-display:400;--w-head:400;--w-fig:400;--w-strong:400;--track:-.022em;--lh-display:1.2;--fs-h1:72pt;--r-card:6mm;--r-shot:6mm;--bw:0mm;--mast-rule:0mm solid transparent;
+  --shadow:0 .3mm .6mm var(--k-60),0 3.2mm 7mm -3.6mm var(--k-61);
+  grid-template-rows:auto auto auto 1fr auto auto auto auto;
+  grid-template-areas:"team top" "h1 h1" "lead lead" "shots shots" "stats stats" "cols cols" "next next" "foot foot"}
+.poster[data-design="7"]::before{display:none}
+.poster[data-design="7"] .team{font-size:27pt}
+.poster[data-design="7"] .team,.poster[data-design="7"] .top{padding-bottom:0}
+.poster[data-design="7"] .top{font-weight:400}
+.poster[data-design="7"] h1{margin-top:12mm}
+.poster[data-design="7"] .lead b{background:linear-gradient(transparent 58%,color-mix(in oklab,var(--accent) 32%,transparent) 58%)}
+.poster[data-design="7"] .stats{margin-top:6mm}
+.poster[data-design="7"] .stat{padding:4.6mm 7mm 5.2mm}
+.poster[data-design="7"] .stat strong{font-size:40pt}
+.poster[data-design="7"] .stat>span,.poster[data-design="7"] figcaption{font-weight:400}
+.poster[data-design="7"] .shot-empty{border-radius:4mm}
+.poster[data-design="7"] .cols{gap:6mm;margin-top:6mm}
+.poster[data-design="7"] .col{background:var(--card);border-radius:var(--r-card);box-shadow:var(--shadow);padding:6mm 7mm 7mm}
+.poster[data-design="7"] .col h2{border-bottom:0;padding-bottom:0;font-size:27pt}
+.poster[data-design="7"] .col ul{margin-top:3.4mm;gap:3.4mm}
+.poster[data-design="7"] .col li{font-size:17.5pt;line-height:1.5}
+.poster[data-design="7"] .col li b{font-size:20pt}
+
+/* ── 디자인 8: 고전 (Loom) ── 에크루 종이, 가는 바탕체 제목, 가는 선과 잉크 선 하나. 그림자·둥근 모서리 없음, 가운데 정렬 */
+.poster[data-design="8"]{--paper:var(--k-62);--card:var(--k-63);--slot:var(--k-63);--ink:var(--k-64);--text:var(--k-65);--muted:var(--k-66);--faint:var(--k-67);--line:var(--k-68);--rule:var(--ink);--hl:currentColor;
+  --f-display:var(--f-batang);--f-fig:var(--f-batang);--w-display:400;--w-head:700;--w-fig:400;--track:-.05em;--lh-display:1.26;--fs-h1:68pt;--r-card:0mm;--r-shot:0mm;--mast-rule:0mm solid transparent;
+  grid-template-columns:minmax(0,1fr);text-align:center;
+  grid-template-rows:auto auto auto auto auto 1fr auto auto auto;
+  grid-template-areas:"top" "team" "h1" "lead" "stats" "shots" "cols" "next" "foot"}
+.poster[data-design="8"]::before{display:none}
+.poster[data-design="8"] .top{flex-direction:row;justify-content:space-between;align-items:baseline;margin-top:12mm;padding-bottom:3mm;border-bottom:.6mm solid var(--rule);text-align:left}
+.poster[data-design="8"] .team{justify-content:center;align-items:baseline;margin-top:11mm;padding-bottom:0;font-size:24pt;font-weight:700}
+.poster[data-design="8"] h1{justify-self:center;margin-top:5mm}
+.poster[data-design="8"] .lead{justify-self:center;max-width:320mm;margin-top:6mm;font-size:22.5pt;line-height:1.58;color:var(--muted)}
+.poster[data-design="8"] .stats{gap:0;margin-top:9mm;border-top:.3mm solid var(--line);border-bottom:.3mm solid var(--line)}
+.poster[data-design="8"] .stat{background:none;border:0;border-radius:0;padding:4.5mm 5mm 5mm;color:var(--ink)}
+.poster[data-design="8"] .stat+.stat{border-left:.3mm solid var(--line)}
+.poster[data-design="8"] .stat strong{font-size:46pt}
+.poster[data-design="8"] .stat strong small{font-size:20pt}
+.poster[data-design="8"] .stat:first-child strong{color:var(--accent)}
+.poster[data-design="8"] .stat:first-child>span{color:var(--muted)}
+.poster[data-design="8"] .shots{margin-top:9mm}
+.poster[data-design="8"] .cols{margin-top:9mm}
+.poster[data-design="8"] .col h2{justify-content:center;border-bottom:0;padding-bottom:0;font-size:27pt;letter-spacing:-.04em}
+.poster[data-design="8"] .col ul{margin-top:3.6mm;gap:4mm}
+.poster[data-design="8"] .col li{font-size:18pt;line-height:1.58}
+.poster[data-design="8"] .col li b{font-size:20.5pt;font-weight:600}
+.poster[data-design="8"] .foot{padding-top:3mm;border-top:.3mm solid var(--line);text-align:left}
+
+/* ── 디자인 9: 왼쪽 이야기 단 (Riso) ── 검정 없이 두 가지 잉크만. 글과 선은 파랑, 면은 강조색. 강조 낱말은 살짝 어긋나게 겹쳐 찍는다 */
+.poster[data-design="9"]{--drum:var(--k-69);--paper:var(--k-70);--card:color-mix(in oklab,var(--accent) 13%,var(--paper));--slot:color-mix(in oklab,var(--accent) 9%,var(--paper));--ink:var(--drum);--text:var(--k-71);--muted:var(--k-72);--faint:var(--k-73);--line:var(--k-74);--rule:var(--drum);--hl:currentColor;
+  --f-body:var(--f-serif);--f-strong:var(--f-sans);--w-display:800;--w-head:800;--w-fig:800;--w-strong:700;--track:-.045em;--lh-display:1.16;--fs-h1:60pt;--r-card:.5mm;--r-shot:.5mm;--bw:0mm;--mast-rule:.4mm solid var(--drum);
+  grid-template-columns:146mm minmax(0,1fr) auto;column-gap:0;grid-template-rows:auto auto auto auto 1fr auto auto;
+  grid-template-areas:"cols team top" "cols h1 h1" "cols lead lead" "cols stats stats" "cols shots shots" "cols next next" "cols foot foot"}
+.poster[data-design="9"]::before{display:none}
+.poster[data-design="9"] .cols{grid-template-columns:minmax(0,1fr);align-content:space-evenly;gap:8mm;margin:0 12mm -10mm calc(var(--pad)*-1);padding:16mm 11mm 16mm var(--pad);background:var(--accent);color:var(--on-accent);--ink:var(--on-accent);--text:color-mix(in oklab,var(--on-accent) 94%,transparent);--rule:var(--on-accent)}
+.poster[data-design="9"] .col h2{font-family:var(--f-sans);font-size:30pt}
+.poster[data-design="9"] .col ul{gap:5mm}
+.poster[data-design="9"] .col li{font-size:19pt;line-height:1.56;letter-spacing:-.03em}
+.poster[data-design="9"] .col li b{font-size:22pt;letter-spacing:-.024em}
+.poster[data-design="9"] .team,.poster[data-design="9"] .top{font-family:var(--f-sans)}
+.poster[data-design="9"] .team{flex-direction:column;align-items:flex-start;gap:.6mm;font-size:24pt}
+.poster[data-design="9"] .team span+span{padding:0;font-size:14.5pt}
+.poster[data-design="9"] h1 br{display:none}
+.poster[data-design="9"] h1{margin-top:10mm;text-wrap:balance}
+.poster[data-design="9"] h1 .hl{text-shadow:.75mm .75mm 0 var(--accent)}
+.poster[data-design="9"] .lead{font-size:20.5pt;line-height:1.56;letter-spacing:-.03em}
+.poster[data-design="9"] .stats{gap:3.5mm;margin-top:9mm}
+.poster[data-design="9"] .stat{padding:4.5mm 5mm 5mm}
+.poster[data-design="9"] .stat strong{font-size:36pt}
+.poster[data-design="9"] .stat strong small{font-size:17pt}
+.poster[data-design="9"] .stat>span{font-family:var(--f-sans);font-size:14.5pt}
+.poster[data-design="9"] .shots{margin-top:9mm;gap:4.5mm}
+/* 오른쪽 자리가 좁고 길어서 옆으로 늘어놓는 배치는 위아래로 바꿔 놓는다 */
+.poster[data-design="9"] .shots .shot:first-child{grid-row:auto;grid-column:auto}
+.poster[data-design="9"] .shots:is(.hero-2,.trio,.top-2){grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1.6fr) minmax(0,1fr)}
+.poster[data-design="9"] .shots:is(.hero-3,.top-3){grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1.6fr) minmax(0,1fr)}
+.poster[data-design="9"] .shots:is(.hero-2,.trio,.top-2,.hero-3,.top-3) .shot:first-child{grid-column:1/-1}
+.poster[data-design="9"] .shots:is(.duo,.side){grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr)}
+.poster[data-design="9"] .shots.side{grid-template-rows:minmax(0,1.5fr) minmax(0,1fr)}
+.poster[data-design="9"] .shots:is(.quad,.phones){grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr) minmax(0,1fr)}
+.poster[data-design="9"] figcaption{font-family:var(--f-sans);font-size:13.5pt}
+.poster[data-design="9"] .next{grid-template-columns:minmax(0,1fr);gap:3mm;padding:6mm 7mm}
+.poster[data-design="9"] .next ol{grid-auto-flow:row;gap:2mm}
+.poster[data-design="9"] .foot{font-family:var(--f-sans)}
+
+/* ── 디자인 10: 설계도 (Blueprint) ── 강조색을 짙게 물들인 도면지, 흰 선과 모눈, 이중 테두리. 숫자와 그림 번호는 고정폭 */
+.poster[data-design="10"]{--paper:color-mix(in oklab,var(--accent) 46%,var(--k-75));--card:color-mix(in oklab,var(--paper) 86%,var(--k-76));--slot:var(--card);--ink:var(--k-77);--text:var(--k-78);--muted:var(--k-79);--faint:var(--k-80);--line:var(--k-81);--rule:var(--k-81);--rule-2:var(--k-82);--grid:var(--k-83);--grid-2:var(--k-84);--hl:currentColor;
+  --f-display:var(--f-plex);--f-body:var(--f-plex);--f-fig:var(--f-mono);--w-display:600;--w-head:600;--w-fig:500;--w-strong:600;--track:-.045em;--lh-display:1.16;--fs-h1:72pt;--r-card:0mm;--r-shot:0mm;
+  background-image:linear-gradient(var(--grid-2) .3mm,transparent .3mm),linear-gradient(90deg,var(--grid-2) .3mm,transparent .3mm),linear-gradient(var(--grid) .25mm,transparent .25mm),linear-gradient(90deg,var(--grid) .25mm,transparent .25mm);
+  background-size:50mm 50mm,50mm 50mm,10mm 10mm,10mm 10mm;background-position:7mm 7mm;
+  grid-template-columns:minmax(0,1fr) 148mm;column-gap:10mm;grid-template-rows:auto auto auto auto 1fr auto auto;
+  grid-template-areas:"team top" "h1 h1" "lead lead" "stats stats" "cols shots" "next next" "foot foot"}
+.poster[data-design="10"]::before{display:none}
+.poster[data-design="10"] .top{min-width:0}
+.poster[data-design="10"] .stats{gap:4mm;margin-top:9mm}
+.poster[data-design="10"] .stat{background:var(--paper);padding:4.6mm 6mm 5mm}
+.poster[data-design="10"] .stat strong{font-size:40pt;letter-spacing:-.05em}
+.poster[data-design="10"] .stat strong small{font-family:var(--f-plex);font-weight:600}
+.poster[data-design="10"] .stat:first-child{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.poster[data-design="10"] .stat:first-child>span{color:color-mix(in oklab,var(--paper) 88%,transparent)}
+.poster[data-design="10"] .shots{min-height:0;margin-top:10mm;grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-rows:minmax(0,1fr);gap:4mm}
+.poster[data-design="10"] .shots .shot:first-child{grid-row:auto;grid-column:auto}
+.poster[data-design="10"] .shot-frame::after{content:"";position:absolute;inset:1.5mm;border:.25mm solid var(--rule-2);pointer-events:none}
+.poster[data-design="10"] .shot-empty{inset:3.2mm;border:0}
+.poster[data-design="10"] .shot-empty span{font-size:12.5pt}
+.poster[data-design="10"] figcaption{font-size:13pt}
+.poster[data-design="10"] figcaption b{display:inline;margin-right:2.5mm;font-family:var(--f-mono);font-weight:500;color:var(--ink)}
+.poster[data-design="10"] figcaption b::before{content:"그림 "}
+.poster[data-design="10"] .cols{grid-template-columns:minmax(0,1fr);align-content:space-between;gap:6mm;margin-top:10mm}
+.poster[data-design="10"] .col h2{border-bottom:.3mm solid var(--rule);font-size:29pt}
+.poster[data-design="10"] .col ul{margin-top:0;gap:0}
+.poster[data-design="10"] .col li{display:grid;grid-template-columns:58mm minmax(0,1fr);gap:6mm;padding:3.4mm 0;border-bottom:.25mm solid var(--rule-2);font-size:19pt;line-height:1.5;letter-spacing:-.03em}
+.poster[data-design="10"] .col li b{margin:0;font-size:20pt;line-height:1.42}
+.poster[data-design="10"] .foot{padding-top:3mm;border-top:.3mm solid var(--rule)}
+
+/* 글·배치 수정 모드 */
+.editing .poster{-webkit-user-select:none;user-select:none}
+.editing .poster [data-move]{cursor:move}
+.editing .poster [data-move]:hover{outline:.4mm dashed color-mix(in srgb,var(--ui-28) 70%,transparent);outline-offset:.8mm}
+.editing .poster .tbox{outline:.3mm dashed color-mix(in srgb,var(--ui-28) 45%,transparent);outline-offset:0}
+.poster [contenteditable]{outline:.6mm solid var(--ui-28)!important;outline-offset:.8mm;border-radius:.8mm;cursor:text!important;-webkit-user-select:text;user-select:text;min-width:6mm}
+
+/* 사이트 공용 PDF 버튼(assets/js/pdf.js)이 붙어도 숨긴다. 포스터에 자체 버튼이 있다 */
+.pdf-button{display:none!important}
+
+/* 미리보기·검사용 (?bare) */
+.bare .bar,.bare .toast,.bare .selbox{display:none}
+.bare .wrap{padding:0}
+.bare,.bare body{background:var(--ui-hi)}
+.bare .poster{box-shadow:none}
+
+@page{size:420mm 594mm;margin:0}
+@media print{
+  html,body{background:var(--ui-hi)}
+  .bar,.toast,.selbox,.shot-tools,.shot-empty em,figcaption:has([data-edit]:empty){display:none!important}
+  .wrap{padding:0}
+  .stage{width:auto!important;height:auto!important;margin:0!important}
+  .poster{transform:none!important;box-shadow:none;break-inside:avoid;page-break-inside:avoid}
+  .poster *{outline:0!important}
+}
+</style>
+</head>
+<body>
+<div class="bar" id="bar">
+  <div class="bar-in">
+    <span class="bar-title">A2 포스터</span>
+    <span class="bar-step"><i>1</i>점선 칸을 눌러 스크린샷 넣기 <em id="slotCount"></em></span>
+    <button type="button" id="btnEdit" title="글을 고치고, 끌어서 옮기고, 글상자를 더합니다"><i>2</i>글·배치 수정</button>
+    <button type="button" id="btnDesign" title="종이·글꼴·분위기가 다른 테마 10가지 중에서 고릅니다">테마</button>
+    <button type="button" id="btnLayout" title="사진과 그림을 몇 장, 어떤 모양으로 놓을지 고릅니다 (1~4장)">이미지 배치</button>
+    <button type="button" id="btnCopy" title="같은 내용을 다른 각도로 쓴 글 가운데 고릅니다" hidden>글 내용</button>
+    <button type="button" id="btnColor" title="포스터의 강조색을 바꿉니다"><span class="dot"></span>색</button>
+    <button type="button" id="btnPdf" class="primary" title="인쇄 창에서 ‘PDF로 저장’을 고르세요"><i>3</i>PDF 저장 (A2)</button>
+    <button type="button" id="btnPptx" title="파워포인트에서 고칠 수 있는 파일로 받습니다 (글상자·도형·그림으로 옮겨집니다)">PPTX로 받기</button>
+    <button type="button" id="btnFonts" title="지금 테마에 쓰인 글꼴 파일을 zip 으로 받습니다. PC 에 설치하면 PPTX 가 화면과 같은 글꼴로 보입니다">글꼴 받기</button>
+    <button type="button" id="btnSave" title="스크린샷이 들어간 포스터 파일을 내려받아 전달합니다"><i>4</i>완성본 내려받기</button>
+    <span class="bar-sp"></span>
+    <button type="button" id="btnZoom" class="ghost">실제 크기로</button>
+    <button type="button" id="btnReset" class="ghost">처음으로</button>
+    <div class="pop" id="popDesign" hidden><h4>테마 고르기. 글과 그림은 그대로 두고 종이·글꼴·분위기가 바뀝니다</h4><div class="designs" id="designs"></div></div>
+    <div class="pop" id="popLayout" hidden><h4>이미지 배치. 사진·그림을 1~4장까지, 놓는 모양을 고릅니다</h4><div class="layouts" id="layouts"></div></div>
+    <div class="pop" id="popCopy" hidden><h4>글 내용 고르기. 제목, 설명, 숫자, 본문이 함께 바뀌고 그림과 테마는 그대로입니다</h4><div class="copies" id="copies"></div></div>
+    <div class="pop" id="popColor" hidden><h4>강조색</h4><div class="swatches" id="swatches"></div><label>직접 고르기 <input type="color" id="colorPick"></label></div>
+  </div>
+  <div class="bar-sub" id="subbar" hidden><div class="bar-in">
+    <span class="tip">끌면 <em>이동</em>, 한 번 누르면 <em>글 수정</em>. 옆 점은 <em>너비</em>, 위아래 점은 <em>높이</em>, 모서리는 둘 다 (Shift+모서리: 통째로 확대·축소)</span>
+    <button type="button" id="btnAddText">＋ 글상자</button>
+    <button type="button" id="btnAddImg">＋ 그림</button>
+    <button type="button" id="btnUndo" title="Ctrl+Z">↶ 되돌리기</button>
+    <button type="button" id="btnRedo" title="Ctrl+Shift+Z">↷ 다시 하기</button>
+    <button type="button" id="btnLayoutReset" title="옮기거나 크기를 바꾸거나 숨긴 것을 처음대로 돌립니다. 글과 글상자는 그대로 둡니다">배치 처음으로</button>
+  </div></div>
+  <div class="bar-warn" id="warn" hidden>내용이 포스터 아래로 넘칩니다. 문장을 조금 줄이거나 다른 테마를 골라 주세요.</div>
+</div>
+<div class="wrap"><div class="stage" id="stage">
+<main class="poster" id="poster" data-design="1">
+<div class="top" data-move><span><span data-edit="program">2026년 아산시 로컬크리에이터 지원사업</span> <span class="badge"><span data-edit="badge">AX</span></span></span><span class="who"><b><span data-edit="person">양설화</span></b><span data-edit="team2">주식회사 이아</span></span></div>
+<div class="team" data-move><span data-edit="team">주식회사 이아</span><span data-edit="service">AI 기반 웹사이트 제작</span></div>
+<h1 data-edit="title" data-move>디자인에서 납품까지, <br><span class="hl">팀으로 만드는</span> 웹사이트</h1>
+<p class="lead" data-edit="lead" data-move>Figma 디자인을 Lovable로 구현한 고객사 웹사이트. 혼자 만드는 화면에서 <b>팀이 함께 관리하는 프로젝트</b>로 넘어가는 절차를 익혔습니다.</p>
+<section class="stats"><div class="stat" data-move><strong data-edit="stat1">5<small>단계</small></strong><span data-edit="statl1">브랜치 → 커밋 → 푸시 → PR → 병합</span></div><div class="stat" data-move><strong data-edit="stat2">2<small>가지 유형</small></strong><span data-edit="statl2">소개 사이트·쇼핑몰 완료 기준 구분</span></div></section>
+<section class="shots hero-2"><figure class="shot" data-slot="s1" data-fit="cover" data-move><div class="shot-frame"><img class="shot-img" data-slot-img="s1" alt="제작한 고객사 홈페이지"><div class="shot-empty"><div class="plus">+</div><strong>제작한 고객사 홈페이지</strong><span>완성된 홈페이지 첫 화면 (PC 전체 화면 캡처)</span><em>눌러서 고르기, 끌어다 놓기, 붙여넣기(Ctrl+V)</em></div><div class="shot-tools"><button type="button" data-act="fit">맞춤/채움</button><button type="button" data-act="replace">바꾸기</button><button type="button" data-act="remove">빼기</button></div></div><figcaption><b>1</b><span data-edit="cap1">Figma 디자인을 Lovable로 구현한 고객사 홈페이지</span></figcaption></figure><figure class="shot" data-slot="s2" data-fit="cover" data-move><div class="shot-frame"><img class="shot-img" data-slot-img="s2" alt="Figma 디자인 또는 편집 화면"><div class="shot-empty"><div class="plus">+</div><strong>Figma 디자인 또는 편집 화면</strong><span>디자인 시안이나 Lovable 편집 화면</span><em>눌러서 고르기, 끌어다 놓기, 붙여넣기(Ctrl+V)</em></div><div class="shot-tools"><button type="button" data-act="fit">맞춤/채움</button><button type="button" data-act="replace">바꾸기</button><button type="button" data-act="remove">빼기</button></div></div><figcaption><b>2</b><span data-edit="cap2">디자인 시안과 구현 과정</span></figcaption></figure><figure class="shot" data-slot="s3" data-fit="cover" data-move><div class="shot-frame"><img class="shot-img" data-slot-img="s3" alt="GitHub 저장소 화면"><div class="shot-empty"><div class="plus">+</div><strong>GitHub 저장소 화면</strong><span>커밋 기록이나 Pull Request 화면</span><em>눌러서 고르기, 끌어다 놓기, 붙여넣기(Ctrl+V)</em></div><div class="shot-tools"><button type="button" data-act="fit">맞춤/채움</button><button type="button" data-act="replace">바꾸기</button><button type="button" data-act="remove">빼기</button></div></div><figcaption><b>3</b><span data-edit="cap3">변경 이력을 남기는 GitHub 저장소</span></figcaption></figure><figure class="shot" data-slot="s4" data-fit="cover" data-move data-off><div class="shot-frame"><img class="shot-img" data-slot-img="s4" alt="그림 4"><div class="shot-empty"><div class="plus">+</div><strong>그림 4</strong><span>사진이나 그림을 넣어 주세요</span><em>눌러서 고르기, 끌어다 놓기, 붙여넣기(Ctrl+V)</em></div><div class="shot-tools"><button type="button" data-act="fit">맞춤/채움</button><button type="button" data-act="replace">바꾸기</button><button type="button" data-act="remove">빼기</button></div></div><figcaption><b>4</b><span data-edit="cap4"></span></figcaption></figure></section>
+<section class="cols"><div class="col" data-move><h2><i>01</i><span data-edit="h1">출발점</span></h2><ul><li><b data-edit="c1l1">디자인은 됐는데, 협업은?</b><span data-edit="c1t1">Figma에서 Lovable로 구현한 뒤 팀원과 함께 고치는 방법이 필요했습니다.</span></li><li><b data-edit="c1l2">고객사에 무엇을 넘길까</b><span data-edit="c1t2">관리자 화면에서 고객이 직접 고칠 범위를 정해야 했습니다.</span></li><li><b data-edit="c1l3">쇼핑몰은 다르다</b><span data-edit="c1t3">소개 사이트와 달리 결제와 주문 데이터가 더해지는 점이 고민이었습니다.</span></li></ul></div><div class="col" data-move><h2><i>02</i><span data-edit="h2">이번 과정에서 한 일</span></h2><ul><li><b data-edit="c2l1">Git · GitHub 협업 시연</b><span data-edit="c2t1">브랜치에서 고치고 Pull Request로 검토한 뒤 합치는 흐름을 화면으로 따라 했습니다.</span></li><li><b data-edit="c2l2">문서와 비밀값 관리</b><span data-edit="c2t2">README에 실행 방법을 남기고, 비밀키가 저장소에 들어가지 않게 하는 법을 배웠습니다.</span></li><li><b data-edit="c2l3">결제 · 배포 · 납품 검토</b><span data-edit="c2t3">결제 연동 시험, 도메인과 배포, 비용과 유지관리 범위를 함께 살폈습니다.</span></li></ul></div><div class="col" data-move><h2><i>03</i><span data-edit="h3">달라진 점</span></h2><ul><li><b data-edit="c3l1">제작 흐름이 한 줄로</b><span data-edit="c3t1">디자인 중심이던 제작을 버전관리·협업·배포·운영까지 이어지는 업무 흐름으로 정리했습니다.</span></li><li><b data-edit="c3l2">쇼핑몰의 추가 검증</b><span data-edit="c3t2">쇼핑몰은 결제와 데이터 처리를 따로 검증해야 한다는 기준이 생겼습니다.</span></li><li><b data-edit="c3l3">팀이 함께 보는 자료</b><span data-edit="c3t3">Git·GitHub 협업 교육 자료를 받아 팀의 공통 기준으로 삼았습니다.</span></li></ul></div></section>
+<footer class="foot" data-move><span data-edit="footl">주식회사 이아 양설화</span><span data-edit="footr">2026년 아산시 로컬크리에이터 지원사업 AX</span></footer>
+</main>
+<div class="selbox" id="selbox" hidden>
+  <div class="sel-tools" id="selTools">
+    <button type="button" data-t="smaller" data-for="block text img">작게</button>
+    <button type="button" data-t="bigger" data-for="block text img">크게</button>
+    <button type="button" data-t="bold" data-for="text">굵게</button>
+    <button type="button" data-t="look" data-for="text">모양</button>
+    <button type="button" data-t="align" data-for="text">정렬</button>
+    <button type="button" data-t="reset" data-for="block">제자리로</button>
+    <button type="button" data-t="hide" data-for="block" class="warn">숨기기</button>
+    <button type="button" data-t="del" data-for="text img" class="warn">삭제</button>
+  </div>
+  <span class="h" data-h="nw"></span>
+  <span class="h" data-h="n"></span>
+  <span class="h" data-h="ne"></span>
+  <span class="h" data-h="w"></span>
+  <span class="h" data-h="e"></span>
+  <span class="h" data-h="sw"></span>
+  <span class="h" data-h="s"></span>
+  <span class="h" data-h="se"></span>
+</div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+<input type="file" id="file" accept="image/*" hidden>
+<script type="application/json" id="copyData">[{"name": "과정 중심", "note": "출발점에서 한 일, 달라진 점까지 순서대로", "h1": "<h1 data-edit=\"title\" data-move>디자인에서 납품까지, <br><span class=\"hl\">팀으로 만드는<\/span> 웹사이트<\/h1>", "lead": "<p class=\"lead\" data-edit=\"lead\" data-move>Figma 디자인을 Lovable로 구현한 고객사 웹사이트. 혼자 만드는 화면에서 <b>팀이 함께 관리하는 프로젝트<\/b>로 넘어가는 절차를 익혔습니다.<\/p>", "stats": "<section class=\"stats\"><div class=\"stat\" data-move><strong data-edit=\"stat1\">5<small>단계<\/small><\/strong><span data-edit=\"statl1\">브랜치 → 커밋 → 푸시 → PR → 병합<\/span><\/div><div class=\"stat\" data-move><strong data-edit=\"stat2\">2<small>가지 유형<\/small><\/strong><span data-edit=\"statl2\">소개 사이트·쇼핑몰 완료 기준 구분<\/span><\/div><\/section>", "cols": "<section class=\"cols\"><div class=\"col\" data-move><h2><i>01<\/i><span data-edit=\"h1\">출발점<\/span><\/h2><ul><li><b data-edit=\"c1l1\">디자인은 됐는데, 협업은?<\/b><span data-edit=\"c1t1\">Figma에서 Lovable로 구현한 뒤 팀원과 함께 고치는 방법이 필요했습니다.<\/span><\/li><li><b data-edit=\"c1l2\">고객사에 무엇을 넘길까<\/b><span data-edit=\"c1t2\">관리자 화면에서 고객이 직접 고칠 범위를 정해야 했습니다.<\/span><\/li><li><b data-edit=\"c1l3\">쇼핑몰은 다르다<\/b><span data-edit=\"c1t3\">소개 사이트와 달리 결제와 주문 데이터가 더해지는 점이 고민이었습니다.<\/span><\/li><\/ul><\/div><div class=\"col\" data-move><h2><i>02<\/i><span data-edit=\"h2\">이번 과정에서 한 일<\/span><\/h2><ul><li><b data-edit=\"c2l1\">Git · GitHub 협업 시연<\/b><span data-edit=\"c2t1\">브랜치에서 고치고 Pull Request로 검토한 뒤 합치는 흐름을 화면으로 따라 했습니다.<\/span><\/li><li><b data-edit=\"c2l2\">문서와 비밀값 관리<\/b><span data-edit=\"c2t2\">README에 실행 방법을 남기고, 비밀키가 저장소에 들어가지 않게 하는 법을 배웠습니다.<\/span><\/li><li><b data-edit=\"c2l3\">결제 · 배포 · 납품 검토<\/b><span data-edit=\"c2t3\">결제 연동 시험, 도메인과 배포, 비용과 유지관리 범위를 함께 살폈습니다.<\/span><\/li><\/ul><\/div><div class=\"col\" data-move><h2><i>03<\/i><span data-edit=\"h3\">달라진 점<\/span><\/h2><ul><li><b data-edit=\"c3l1\">제작 흐름이 한 줄로<\/b><span data-edit=\"c3t1\">디자인 중심이던 제작을 버전관리·협업·배포·운영까지 이어지는 업무 흐름으로 정리했습니다.<\/span><\/li><li><b data-edit=\"c3l2\">쇼핑몰의 추가 검증<\/b><span data-edit=\"c3t2\">쇼핑몰은 결제와 데이터 처리를 따로 검증해야 한다는 기준이 생겼습니다.<\/span><\/li><li><b data-edit=\"c3l3\">팀이 함께 보는 자료<\/b><span data-edit=\"c3t3\">Git·GitHub 협업 교육 자료를 받아 팀의 공통 기준으로 삼았습니다.<\/span><\/li><\/ul><\/div><\/section>"}, {"name": "사업 소개", "note": "초기 사업계획서의 사업 이야기와 이번 과정에서 한 일을 함께", "h1": "<h1 data-edit=\"title\" data-move>브랜드를 만들던 팀이 <br><span class=\"hl\">웹사이트까지<\/span> 만듭니다<\/h1>", "lead": "<p class=\"lead\" data-edit=\"lead\" data-move>브랜딩과 디자인, 콘텐츠를 해 온 에이전시가 AI로 고객사 웹사이트를 만듭니다. <b>팀으로 만들고 넘겨주는 절차<\/b>를 정리했습니다.<\/p>", "stats": "<section class=\"stats\"><div class=\"stat\" data-move><strong data-edit=\"stat1\">800<small>여 건<\/small><\/strong><span data-edit=\"statl1\">브랜딩·디자인 프로젝트 경험<\/span><\/div><div class=\"stat\" data-move><strong data-edit=\"stat2\">10<small>여 개<\/small><\/strong><span data-edit=\"statl2\">브랜딩한 뷰티 수출 브랜드<\/span><\/div><div class=\"stat\" data-move><strong data-edit=\"stat3\">2<small>가지 유형<\/small><\/strong><span data-edit=\"statl3\">소개 사이트와 쇼핑몰 구분<\/span><\/div><\/section>", "cols": "<section class=\"cols\"><div class=\"col\" data-move><h2><i>01<\/i><span data-edit=\"h1\">어떤 팀인가<\/span><\/h2><ul><li><b data-edit=\"c1l1\">디자인 광고 에이전시<\/b><span data-edit=\"c1t1\">W2LAB라는 이름으로 브랜딩, 홈페이지, 디자인, 사진과 영상 콘텐츠를 만들어 왔습니다.<\/span><\/li><li><b data-edit=\"c1l2\">뷰티 브랜드 경험<\/b><span data-edit=\"c1t2\">뷰티 수출 브랜드 10여 개를 직접 브랜딩하고 대행했습니다.<\/span><\/li><li><b data-edit=\"c1l3\">아산 온천수 브랜드도<\/b><span data-edit=\"c1t3\">아산 온천수 스킨케어 ‘설온’을 준비하며 결제가 되는 자사몰을 계획하고 있습니다.<\/span><\/li><\/ul><\/div><div class=\"col\" data-move><h2><i>02<\/i><span data-edit=\"h2\">이번 과정에서 한 일<\/span><\/h2><ul><li><b data-edit=\"c2l1\">Figma에서 Lovable로<\/b><span data-edit=\"c2t1\">디자인을 실제 웹사이트로 구현한 뒤, 팀이 함께 고치고 넘기는 방법을 물었습니다.<\/span><\/li><li><b data-edit=\"c2l2\">Git과 GitHub 흐름<\/b><span data-edit=\"c2t2\">브랜치, 커밋, Pull Request, 병합, 충돌 대응을 화면 시연으로 보았습니다.<\/span><\/li><li><b data-edit=\"c2l3\">쇼핑몰의 추가 요건<\/b><span data-edit=\"c2t3\">회원, 주문, 결제 데이터와 실패 뒤 복구까지 챙겨야 한다는 점을 확인했습니다.<\/span><\/li><\/ul><\/div><div class=\"col\" data-move><h2><i>03<\/i><span data-edit=\"h3\">달라진 점<\/span><\/h2><ul><li><b data-edit=\"c3l1\">제작 흐름이 한 줄로<\/b><span data-edit=\"c3t1\">디자인 중심이던 제작을 버전관리·협업·배포·운영까지 이어지는 업무 흐름으로 정리했습니다.<\/span><\/li><li><b data-edit=\"c3l2\">쇼핑몰의 추가 검증<\/b><span data-edit=\"c3t2\">쇼핑몰은 결제와 데이터 처리를 따로 검증해야 한다는 기준이 생겼습니다.<\/span><\/li><li><b data-edit=\"c3l3\">팀이 함께 보는 자료<\/b><span data-edit=\"c3t3\">Git·GitHub 협업 교육 자료를 받아 팀의 공통 기준으로 삼았습니다.<\/span><\/li><\/ul><\/div><\/section>"}, {"name": "문제에서 출발", "note": "풀려는 문제, 찾은 답, 앞으로 확인할 것", "h1": "<h1 data-edit=\"title\" data-move>화면이 완성돼도 <br><span class=\"hl\">납품은 끝나지<\/span> 않습니다<\/h1>", "lead": "<p class=\"lead\" data-edit=\"lead\" data-move>AI 도구로 화면은 빨리 만들어집니다. 그 뒤에 남는 <b>함께 고치기, 결제, 넘겨주기<\/b>라는 세 가지 숙제를 정리했습니다.<\/p>", "stats": "<section class=\"stats\"><div class=\"stat\" data-move><strong data-edit=\"stat1\">2<small>가지 유형<\/small><\/strong><span data-edit=\"statl1\">소개 사이트와 쇼핑몰 구분<\/span><\/div><div class=\"stat\" data-move><strong data-edit=\"stat2\">1<small>건<\/small><\/strong><span data-edit=\"statl2\">먼저 완주할 Pull Request<\/span><\/div><div class=\"stat\" data-move><strong data-edit=\"stat3\">1<small>장<\/small><\/strong><span data-edit=\"statl3\">고객사 인수인계서<\/span><\/div><\/section>", "cols": "<section class=\"cols\"><div class=\"col\" data-move><h2><i>01<\/i><span data-edit=\"h1\">남는 숙제<\/span><\/h2><ul><li><b data-edit=\"c1l1\">여럿이 고치면 엉킨다<\/b><span data-edit=\"c1t1\">팀원이 같은 사이트를 함께 고칠 때 누가 무엇을 바꿨는지 남겨야 합니다.<\/span><\/li><li><b data-edit=\"c1l2\">고객사에 넘길 범위<\/b><span data-edit=\"c1t2\">관리자 화면을 어디까지 제공할지, 수정과 유지관리는 누가 맡을지 정해야 합니다.<\/span><\/li><li><b data-edit=\"c1l3\">쇼핑몰은 돈이 오간다<\/b><span data-edit=\"c1t3\">결제 화면만 붙여서는 부족하고 주문과 결제 데이터, 실패 뒤 복구가 필요합니다.<\/span><\/li><\/ul><\/div><div class=\"col\" data-move><h2><i>02<\/i><span data-edit=\"h2\">알게 된 방법<\/span><\/h2><ul><li><b data-edit=\"c2l1\">변경 이력 남기기<\/b><span data-edit=\"c2t1\">브랜치에서 고치고 Pull Request로 검토한 뒤 병합하는 흐름을 보았습니다.<\/span><\/li><li><b data-edit=\"c2l2\">문서와 규칙<\/b><span data-edit=\"c2t2\">README와 AI 도구가 따를 작업 규칙을 남기고, 비밀키는 저장소에 넣지 않습니다.<\/span><\/li><li><b data-edit=\"c2l3\">결제는 시험부터<\/b><span data-edit=\"c2t3\">PG 연동은 테스트 키로 먼저 시험하는 방법을 제안받았습니다.<\/span><\/li><\/ul><\/div><div class=\"col\" data-move><h2><i>03<\/i><span data-edit=\"h3\">확인할 것<\/span><\/h2><ul><li><b data-edit=\"c3l1\">협업 한 번 완주<\/b><span data-edit=\"c3t1\">검토와 병합을 마친 Pull Request 1건을 실제로 만들어 봅니다.<\/span><\/li><li><b data-edit=\"c3l2\">게시본 확인<\/b><span data-edit=\"c3t2\">실제로 게시한 사이트에서 고객이 주요 업무를 끝까지 할 수 있는지 봅니다.<\/span><\/li><li><b data-edit=\"c3l3\">계정과 비용<\/b><span data-edit=\"c3t3\">도메인과 배포 서비스의 비용을 누가 부담하는지, 장애 때 연락할 곳을 적어 둡니다.<\/span><\/li><\/ul><\/div><\/section>"}, {"name": "묻고 답하기", "note": "관람객이 물을 만한 질문 세 가지에 답하는 쉬운 글", "h1": "<h1 data-edit=\"title\" data-move>AI로 만든 웹사이트, <br><span class=\"hl\">어떻게 넘겨<\/span> 드릴까요<\/h1>", "lead": "<p class=\"lead\" data-edit=\"lead\" data-move>고객사 웹사이트를 AI 도구로 만드는 팀이 스스로에게 던진 질문 세 가지와 지금까지 찾은 답입니다.<\/p>", "stats": "<section class=\"stats\"><div class=\"stat\" data-move><strong data-edit=\"stat1\">2<small>가지 유형<\/small><\/strong><span data-edit=\"statl1\">소개 사이트와 쇼핑몰 구분<\/span><\/div><div class=\"stat\" data-move><strong data-edit=\"stat2\">4<small>종<\/small><\/strong><span data-edit=\"statl2\">PR·README·점검표·인수인계서 준비<\/span><\/div><\/section>", "cols": "<section class=\"cols\"><div class=\"col\" data-move><h2><i>01<\/i><span data-edit=\"h1\">어떻게 만드나요<\/span><\/h2><ul><li><b data-edit=\"c1l1\">디자인은 Figma<\/b><span data-edit=\"c1t1\">화면 디자인과 디자인 가이드를 Figma로 잡습니다.<\/span><\/li><li><b data-edit=\"c1l2\">구현은 Lovable<\/b><span data-edit=\"c1t2\">디자인을 Lovable에서 실제로 움직이는 웹사이트로 옮깁니다.<\/span><\/li><li><b data-edit=\"c1l3\">게시와 호스팅<\/b><span data-edit=\"c1t3\">Lovable의 게시 기능을 쓰되, 따로 호스팅이 필요한지는 구성에 따라 정합니다.<\/span><\/li><\/ul><\/div><div class=\"col\" data-move><h2><i>02<\/i><span data-edit=\"h2\">어떻게 함께 고치나요<\/span><\/h2><ul><li><b data-edit=\"c2l1\">브랜치에서 작업<\/b><span data-edit=\"c2t1\">원본을 바로 건드리지 않고 새 브랜치에서 고칩니다.<\/span><\/li><li><b data-edit=\"c2l2\">Pull Request로 검토<\/b><span data-edit=\"c2t2\">바꾼 내용을 서로 확인한 뒤에 병합합니다.<\/span><\/li><li><b data-edit=\"c2l3\">충돌이 나면<\/b><span data-edit=\"c2t3\">팀원끼리 같은 곳을 다르게 고쳤을 때 대응하는 방법도 안내받았습니다.<\/span><\/li><\/ul><\/div><div class=\"col\" data-move><h2><i>03<\/i><span data-edit=\"h3\">어떻게 넘기나요<\/span><\/h2><ul><li><b data-edit=\"c3l1\">README<\/b><span data-edit=\"c3t1\">설치와 실행, 배포, 복구 방법을 프로젝트에 적어 둡니다.<\/span><\/li><li><b data-edit=\"c3l2\">인수인계서<\/b><span data-edit=\"c3t2\">계정 소유자, 비용을 부담하는 쪽, 수정 범위, 장애 연락처를 한 장에 정리합니다.<\/span><\/li><li><b data-edit=\"c3l3\">유형별 점검표<\/b><span data-edit=\"c3t3\">소개 사이트와 쇼핑몰은 완료 기준이 다르므로 점검표를 나눕니다.<\/span><\/li><\/ul><\/div><\/section>"}]</script>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const root = document.documentElement;
+  const poster = $("poster"), stage = $("stage"), bar = $("bar"), fileInput = $("file");
+  const toastEl = $("toast"), warn = $("warn"), slotCount = $("slotCount"), selbox = $("selbox"), selTools = $("selTools");
+  const btnEdit = $("btnEdit"), btnZoom = $("btnZoom"), subbar = $("subbar");
+  const query = new URLSearchParams(location.search);
+  const bare = query.has("bare");
+  const KEY = "ax-poster:" + location.pathname;
+  const MAX_SIDE = 2800;          // 긴 변 픽셀. A2 인쇄에서 큰 칸도 200dpi 안팎이 나온다
+  const DESIGNS = ["기본", "색 머리띠", "어두운 바탕", "신문", "그림 먼저", "굵은 포스터", "둥근 카드", "고전", "왼쪽 이야기 단", "설계도"];
+  // 이미지 배치: [클래스, 장수, 이름, 미리보기 칸(x, y, 너비, 높이)]
+  const LAYOUTS = [
+    ["solo", 1, "한 장 크게", [[2, 2, 44, 26]]],
+    ["duo", 2, "둘 나란히", [[2, 2, 21, 26], [25, 2, 21, 26]]],
+    ["side", 2, "큰 것과 작은 것", [[2, 2, 28, 26], [32, 2, 14, 26]]],
+    ["hero-2", 3, "큰 것 옆에 둘", [[2, 2, 28, 26], [32, 2, 14, 12], [32, 16, 14, 12]]],
+    ["trio", 3, "셋 나란히", [[2, 2, 13.3, 26], [17.3, 2, 13.3, 26], [32.7, 2, 13.3, 26]]],
+    ["top-2", 3, "큰 것 아래 둘", [[2, 2, 44, 15], [2, 19, 21, 9], [25, 19, 21, 9]]],
+    ["quad", 4, "넷, 두 줄", [[2, 2, 21, 12], [25, 2, 21, 12], [2, 16, 21, 12], [25, 16, 21, 12]]],
+    ["phones", 4, "넷 나란히", [[2, 2, 9.5, 26], [13.5, 2, 9.5, 26], [25, 2, 9.5, 26], [36.5, 2, 9.5, 26]]],
+    ["hero-3", 4, "큰 것 옆에 셋", [[2, 2, 30, 26], [34, 2, 12, 7.3], [34, 11.35, 12, 7.3], [34, 20.7, 12, 7.3]]],
+    ["top-3", 4, "큰 것 아래 셋", [[2, 2, 44, 15], [2, 19, 13.3, 9], [17.3, 19, 13.3, 9], [32.7, 19, 13.3, 9]]],
+  ];
+  // 글 내용: 빌드할 때 넣어 둔 여러 벌의 글(제목·한 줄 설명·숫자 카드·본문). [{name, note, h1, lead, stats, cols}]
+  let COPIES = [];
+  try { COPIES = JSON.parse($("copyData").textContent) || []; } catch (err) { COPIES = []; }
+  const COLORS = ["#e8590c", "#c92a2a", "#c2255c", "#9c36b5", "#6741d9", "#2f5bd3", "#1971c2", "#0b7285", "#1f8a4c", "#5c940d", "#b7791f", "#343a40"];
+  let S = 1;                      // 화면 배율
+  let actual = false;             // 실제 크기 보기
+  let active = null;              // 붙여넣기를 받을 칸
+  let pending = null;             // 파일 창을 연 대상(칸, 또는 "ibox")
+  let db = null, saveTimer = 0, toastTimer = 0;
+  let sel = null;                 // 선택한 덩어리 [data-move]
+  let textEl = null, textSnap = null;   // 글 수정 중인 요소
+  let drag = null;                // 끌기 상태
+  let swallowClick = false;
+  let lastNudge = 0;
+  const undo = [], redo = [];
+
+  if (bare) root.classList.add("bare");
+  const editing = () => root.classList.contains("editing");
+  const shotsAll = () => [...poster.querySelectorAll(".shot:not([data-off])")];   // 지금 배치에서 보이는 칸
+  const accentNow = () => root.dataset.accent || getComputedStyle(root).getPropertyValue("--accent").trim();
+
+  // ── 화면 맞춤 ──
+  function fit() {
+    const w = poster.offsetWidth, h = poster.offsetHeight;
+    S = bare || actual ? 1 : Math.min(1, (root.clientWidth - 32) / w);
+    poster.style.transform = S === 1 ? "" : "scale(" + S + ")";
+    stage.style.width = w * S + "px";
+    stage.style.height = h * S + "px";
+    drawSel();
+  }
+
+  function toast(msg, ms) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove("show"), ms || 3600);
+  }
+
+  // ── 상태 표시: 빈 칸 수, 넘침 ──
+  function refresh() {
+    const empty = shotsAll().filter((f) => !f.classList.contains("has-img") && !f.hasAttribute("data-hidden")).length;
+    root.dataset.emptySlots = String(empty);
+    slotCount.textContent = empty ? "(" + empty + "칸 남음)" : "(모두 채움)";
+    // 옮긴 거리(translate)는 치지 않고, 원래 자리 기준으로 아래 여백을 넘는지 본다
+    const limit = poster.clientHeight - (parseFloat(getComputedStyle(poster).paddingBottom) || 0) + 1.5;
+    const over = [...poster.children].some((el) => {
+      if (el.dataset.box || !el.offsetHeight) return false;
+      return el.offsetTop + el.offsetHeight + (parseFloat(getComputedStyle(el).marginBottom) || 0) > limit;
+    });
+    root.dataset.overflow = String(over);
+    warn.hidden = !over;
+    $("btnUndo").disabled = !undo.length;
+    $("btnRedo").disabled = !redo.length;
+  }
+
+  // ── 브라우저에 임시 저장 (IndexedDB). 같은 주소로 다시 열면 이어서 작업한다 ──
+  function openDb() {
+    return new Promise((resolve) => {
+      try {
+        const req = indexedDB.open("ax-poster", 1);
+        req.onupgradeneeded = () => req.result.createObjectStore("state");
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => resolve(null);
+      } catch (e) { resolve(null); }
+    });
+  }
+  function dbGet() {
+    return new Promise((resolve) => {
+      if (!db) return resolve(null);
+      const req = db.transaction("state").objectStore("state").get(KEY);
+      req.onsuccess = () => resolve(req.result || null);
+      req.onerror = () => resolve(null);
+    });
+  }
+  function cleanHtml() {
+    const c = poster.cloneNode(true);
+    c.querySelectorAll("[contenteditable]").forEach((el) => el.removeAttribute("contenteditable"));
+    c.querySelectorAll(".drag").forEach((el) => el.classList.remove("drag"));
+    return c.innerHTML;
+  }
+  function save() {
+    refresh();
+    drawSel();
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(() => {
+      if (!db) return;
+      const state = { v: 2, rev: root.dataset.rev, html: cleanHtml(), design: poster.dataset.design, copy: poster.dataset.copy || "0", accent: root.dataset.accent || "" };
+      try { db.transaction("state", "readwrite").objectStore("state").put(state, KEY); } catch (e) {}
+    }, 350);
+  }
+  function restore(state) {
+    // rev 가 다르면 파일이 새로 올라온 것이므로 예전 임시 저장분은 쓰지 않는다
+    if (!state || state.v !== 2 || state.rev !== root.dataset.rev || typeof state.html !== "string") return;
+    poster.innerHTML = state.html;
+    if (state.design) poster.dataset.design = state.design;
+    if (state.copy) poster.dataset.copy = state.copy;
+    if (state.accent) setAccent(state.accent);
+  }
+
+  // ── 되돌리기 ──
+  function snap() { return { nodes: poster.cloneNode(true), design: poster.dataset.design, copy: poster.dataset.copy || "0", accent: root.dataset.accent || "" }; }
+  function pushUndo() {
+    undo.push(snap());
+    if (undo.length > 40) undo.shift();
+    redo.length = 0;
+  }
+  function applySnap(s) {
+    const c = s.nodes.cloneNode(true);
+    c.querySelectorAll("[contenteditable]").forEach((el) => el.removeAttribute("contenteditable"));
+    poster.replaceChildren(...c.childNodes);
+    poster.dataset.design = s.design;
+    poster.dataset.copy = s.copy || "0";
+    if (s.accent) setAccent(s.accent); else clearAccent();
+    textEl = null; sel = null; active = null;
+    markPanels(); fit(); save();
+  }
+  function doUndo() { if (textEl) stopText(); if (!undo.length) return; redo.push(snap()); applySnap(undo.pop()); }
+  function doRedo() { if (textEl) stopText(); if (!redo.length) return; undo.push(snap()); applySnap(redo.pop()); }
+
+  // ── 디자인 · 색 ──
+  function luminance(hex) {
+    const m = /^#?([0-9a-f]{6})$/i.exec(hex || "");
+    if (!m) return 0;
+    const c = [0, 2, 4].map((i) => parseInt(m[1].substr(i, 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)));
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+  }
+  function setAccent(c) {
+    root.dataset.accent = c;
+    root.style.setProperty("--accent", c);
+    syncOnAccent(c);
+  }
+  function syncOnAccent(c) {   // 강조색 위 글자: 흰색과 검정 중 대비가 높은 쪽
+    c = c || getComputedStyle(root).getPropertyValue("--accent").trim();
+    root.style.setProperty("--on-accent", luminance(c) > 0.19 ? "oklch(17% .006 260)" : "oklch(99.2% .004 100)");   // 0.19 를 넘으면 검정 쪽 대비가 더 높다
+  }
+  function clearAccent() {
+    delete root.dataset.accent;
+    root.style.removeProperty("--accent");
+    syncOnAccent();
+    if (!root.getAttribute("style")) root.removeAttribute("style");
+  }
+  function setDesign(n) {
+    const moved = [...poster.querySelectorAll("[data-move]:not([data-box])")].filter(hasGeom);
+    poster.dataset.design = String(n);
+    if (moved.length) {
+      moved.forEach(clearGeom);
+      toast("테마를 바꾸면서 옮기거나 크기를 바꾼 것은 처음대로 돌렸습니다. 되돌리려면 ‘되돌리기’(Ctrl+Z)를 누르세요.", 5200);
+    }
+    markPanels(); fit(); save();
+  }
+  // ── 글 내용 ──
+  // 제목·한 줄 설명·숫자 카드·본문 네 덩어리를 통째로 갈아 끼운다. 옮기거나 크기를 바꾼 자리는 그대로 둔다.
+  const copyNow = () => parseInt(poster.dataset.copy || "0", 10) || 0;
+  function setCopy(i, quiet) {
+    const c = COPIES[i];
+    if (!c) return;
+    const keep = (from, to) => { ["style", "data-hidden"].forEach((a) => { if (from.hasAttribute(a)) to.setAttribute(a, from.getAttribute(a)); }); };
+    [["h1", "h1"], [".lead", "lead"], [".stats", "stats"], [".cols", "cols"]].forEach((pair) => {
+      const old = poster.querySelector(":scope > " + pair[0]);
+      if (!old || !c[pair[1]]) return;
+      const tpl = document.createElement("template");
+      tpl.innerHTML = c[pair[1]];
+      const neu = tpl.content.firstElementChild;
+      keep(old, neu);
+      const a = old.querySelectorAll("[data-move]"), b = neu.querySelectorAll("[data-move]");
+      if (a.length === b.length) a.forEach((el, k) => keep(el, b[k]));
+      old.replaceWith(neu);
+    });
+    poster.dataset.copy = String(i);
+    textEl = null; sel = null; active = null;
+    if (quiet) return;
+    const last = c.name.charCodeAt(c.name.length - 1) - 0xac00, jong = last >= 0 && last <= 11171 ? last % 28 : 0;
+    toast("글 내용을 ‘" + c.name + "’" + (jong && jong !== 8 ? "으로" : "로") + " 바꿨습니다. 직접 고친 제목이나 본문이 있었다면 ‘되돌리기’로 돌아갈 수 있습니다.", 5200);
+    markPanels(); fit(); save();
+  }
+  const plainText = (h) => { const tpl = document.createElement("template"); tpl.innerHTML = h.replace(/<br>/g, " "); return tpl.content.textContent.replace(/\s+/g, " ").trim(); };
+
+  // ── 이미지 배치 ──
+  const shotsBox = () => poster.querySelector(".shots");
+  function layoutNow() {
+    const box = shotsBox();
+    return box ? (LAYOUTS.find((l) => box.classList.contains(l[0])) || [""])[0] : "";
+  }
+  function setLayout(name, quiet) {
+    const box = shotsBox(), def = LAYOUTS.find((l) => l[0] === name);
+    if (!box || !def) return;
+    const figs = [...box.querySelectorAll(".shot")];
+    if (figs.length < def[1]) return;
+    LAYOUTS.forEach((l) => box.classList.remove(l[0]));
+    box.classList.add(name);
+    let put = 0;
+    figs.forEach((f, i) => {
+      const off = i >= def[1];
+      if (off && !f.hasAttribute("data-off") && f.classList.contains("has-img")) put++;
+      f.toggleAttribute("data-off", off);
+      clearGeom(f);                       // 칸 모양이 바뀌므로 손으로 옮기거나 늘린 것은 처음대로
+    });
+    if (sel && sel.closest("[data-off]")) select(null);
+    if (active && active.hasAttribute("data-off")) active = null;
+    if (quiet) return;
+    if (put) toast("넣어 둔 그림 " + put + "장은 지우지 않고 접어 두었습니다. 장수를 다시 늘리면 그대로 나옵니다.", 5200);
+    markPanels(); fit(); save();
+  }
+  function layoutThumb(cells) {
+    return '<svg viewBox="0 0 48 30" aria-hidden="true">' + cells.map((c, i) =>
+      '<rect x="' + c[0] + '" y="' + c[1] + '" width="' + c[2] + '" height="' + c[3] + '" rx="1" fill="currentColor" fill-opacity="' + (i ? ".42" : ".8") + '"/>').join("") + "</svg>";
+  }
+  function thumb(n) {
+    const F = { a: "var(--accent)", k: "#1c1f26", b: "#16110f", s: "#c9ced6", t: "#a4abb7", l: "#e6e8ec", w: "#fdfdfc", W: "#fdfdfc", d: "#1a1512", g: "#2e2723", c: "#f1ede2", e: "#ddd5c3",
+      n: "#3a4656", N: "#2b3543", h: "#f1f4f7", p: "color-mix(in oklab,var(--accent) 15%,#f7f1e3)", q: "color-mix(in oklab,var(--accent) 7%,#f8f5ea)", y: "#f7f4ec", u: "#2c3fa3",
+      v: "color-mix(in oklab,var(--accent) 14%,#f7f4ec)", B: "color-mix(in oklab,var(--accent) 46%,#0d1b33)", L: "rgba(255,255,255,.85)", M: "rgba(255,255,255,.28)", x: "rgba(255,255,255,.55)", O: "none" };
+    const title = (x, y, c1, c2, w) => [[x, y, w || 24, 2.6, c1], [x, y + 3.6, (w || 24) * 0.74, 2.6, c2]];
+    const three = (y, h, c, c0) => [[3, y, 11.3, h, c0 || c], [15.35, y, 11.3, h, c], [27.7, y, 11.3, h, c]];
+    const hero = (y, c, x, w) => { x = x || 3; w = w || 36; const a = w * 0.66; return [[x, y, a, 15, c], [x + a + 1, y, w - a - 1, 7, c], [x + a + 1, y + 8, w - a - 1, 7, c]]; };
+    const mast = (c, r, x, w) => [[x || 3, 3.6, 9, 1.5, c], [(x || 3) + (w || 36) - 8, 3.9, 8, .9, r || c], [x || 3, 6.6, w || 36, .25, c]];
+    const row = (y, c) => [[5, y, 3, 3, c], [10, y, 8, 3.5, "l"], [19.5, y, 8, 3.5, "l"], [29, y, 8, 3.5, "l"]];
+    const P = {
+      1: ["w", [0, 0, 42, .7, "a"], ...mast("k", "t"), ...title(3, 9.5, "k", "a"), [3, 17.5, 28, 1.2, "t"], ...three(20.5, 5, "l", "a"), ...hero(27.5, "s"), [3, 45, 11.3, .5, "k"], [15.35, 45, 11.3, .5, "k"], [27.7, 45, 11.3, .5, "a"], ...three(46.5, 9, "l")],
+      2: ["w", [0, 0, 42, 21.5, "a"], [3, 4, 9, 1.5, "L"], [31, 4.3, 8, .9, "x"], ...title(3, 8.5, "L", "L"), [3, 16.8, 28, 1.2, "x"], ...three(24.5, 5, "l", "k"), ...hero(31, "l"), ...three(47.5, 9, "l")],
+      3: ["d", ...mast("c", "x").slice(0, 2), [3, 6.6, 36, .2, "M"], ...title(3, 9.5, "c", "a"), [3, 17.5, 28, 1.2, "x"], ...hero(21, "g"), [3, 37.6, 36, .2, "M"], [3, 39, 5, 2.8, "a"], [15.35, 39, 5, 2.8, "c"], [27.7, 39, 5, 2.8, "c"], [3, 43.2, 36, .2, "M"],
+          [3, 45.5, 8, 1.2, "c"], [15.35, 45.5, 8, 1.2, "c"], [27.7, 45.5, 8, 1.2, "c"], ...three(48, 8, "g")],
+      4: ["c", [3, 3.4, 36, .2, "b"], [15, 4.6, 12, 2, "b"], [3, 7.6, 36, .7, "b"], ...title(3, 10, "b", "b"), [3, 18.5, 17, 1, "t"], [3, 20.5, 17, 1, "t"], [3, 22.5, 11, 1, "t"], [23, 18, 16, .3, "b"], [23, 19.2, 4.5, 2, "a"], [29, 19.7, 10, 1, "t"], [23, 21.9, 16, .2, "t"], [23, 22.7, 4.5, 2, "b"], [29, 23.2, 10, 1, "t"],
+          ...hero(27, "e"), [3, 44, 36, .7, "b"], [14.9, 45.6, .2, 10.5, "t"], [27.3, 45.6, .2, 10.5, "t"], [3, 45.8, 9, 1.3, "b"], [16.5, 45.8, 9, 1.3, "b"], [29, 45.8, 9, 1.3, "b"], [3, 48.4, 10, 7.5, "e"], [16.5, 48.4, 9.5, 7.5, "e"], [29, 48.4, 10, 7.5, "e"]],
+      5: ["n", [3, 3.6, 9, 1.5, "h"], [31, 3.9, 8, .9, "x"], [3, 6.4, 36, .2, "M"], ...hero(8, "N"), [3, 25.5, 36, 30, "h"], ...title(5, 28, "k", "a", 22), [5, 36.2, 24, 1, "t"], [5, 39, 32, .5, "k"], [5, 40.4, 4, 2.2, "a"], [16, 40.4, 4, 2.2, "k"], [27, 40.4, 4, 2.2, "k"],
+          [5, 45.4, 9.5, .3, "t"], [16.2, 45.4, 9.5, .3, "t"], [27.4, 45.4, 9.5, .3, "t"], [5, 46.6, 9.5, 6.5, "l"], [16.2, 46.6, 9.5, 6.5, "l"], [27.4, 46.6, 9.5, 6.5, "l"]],
+      6: ["p", [0, 0, 42, 1.3, "b"], [3, 4, 9, 1.6, "b"], [31, 4.3, 8, .9, "b"], [3, 6.8, 36, .5, "b"], ...title(3, 9.5, "b", "b"), [3, 18.5, 11.3, 4.5, "a"], [15.35, 18.5, 11.3, 4.5, "b"], [27.7, 18.5, 11.3, 4.5, "W"], [3, 25.5, 24, 13, "W"], [28.5, 25.5, 10.5, 6, "W"], [28.5, 32.5, 10.5, 6, "W"], [3, 41, 36, 15.5, "W"], ...row(42.6, "b"), ...row(47.3, "b"), ...row(52, "b")],
+      7: ["q", [3, 4, 9, 1.6, "k"], [31, 4.3, 8, .9, "t"], ...title(3, 8.5, "k", "k"), [3, 16.5, 26, 1.2, "t"], ...hero(19.5, "w"), ...three(36, 4.5, "w", "a"), ...three(42, 14, "w")],
+      8: ["c", [3, 3.4, 8, .8, "t"], [31, 3.4, 8, .8, "t"], [3, 5.2, 36, .5, "k"], [16, 7.6, 10, 1.3, "k"], [9, 10.6, 24, 2.6, "k"], [12, 14.2, 18, 2.6, "k"], [8, 18.6, 26, 1.1, "t"], [3, 21.4, 36, .2, "t"], [6.5, 22.8, 6, 2.6, "a"], [18, 22.8, 6, 2.6, "k"], [29.5, 22.8, 6, 2.6, "k"], [3, 26.8, 36, .2, "t"],
+          ...hero(29, "e"), [5.6, 46.4, 6, 1.2, "k"], [18, 46.4, 6, 1.2, "k"], [30.3, 46.4, 6, 1.2, "k"], [4.4, 48.6, 8.5, 7, "e"], [16.8, 48.6, 8.5, 7, "e"], [29.1, 48.6, 8.5, 7, "e"]],
+      9: ["y", [0, 0, 14.5, 60, "a"], [2.5, 6, 8, 1.2, "L"], [2.5, 8.4, 9.5, 9, "x"], [2.5, 23, 8, 1.2, "L"], [2.5, 25.4, 9.5, 9, "x"], [2.5, 40, 8, 1.2, "L"], [2.5, 42.4, 9.5, 9, "x"],
+          [17, 3.6, 8, 1.5, "u"], [32, 3.9, 7, .9, "u"], [17, 6.6, 22, .3, "u"], ...title(17, 9, "u", "u", 21), [17, 16.6, 20, 1, "u"], [17, 19.4, 6.9, 4, "a"], [24.55, 19.4, 6.9, 4, "v"], [32.1, 19.4, 6.9, 4, "v"], [17, 25, 22, 17.5, "v"], [17, 43.5, 10.6, 11.5, "v"], [28.4, 43.5, 10.6, 11.5, "v"]],
+      10: ["B", [10.5, 0, .12, 60, "M"], [21, 0, .12, 60, "M"], [31.5, 0, .12, 60, "M"], [0, 15, 42, .12, "M"], [0, 30, 42, .12, "M"], [0, 45, 42, .12, "M"], [3, 3.6, 9, 1.5, "L"], [31, 3.9, 8, .9, "x"], [3, 6.6, 36, .25, "L"], ...title(3, 9.5, "L", "L"), [3, 17.5, 26, 1.1, "x"],
+          [3, 20.5, 11.3, 4.5, "L"], [15.35, 20.5, 11.3, 4.5, "O"], [27.7, 20.5, 11.3, 4.5, "O"], [3, 29.5, 21, .3, "L"], [3, 31, 21, 6, "M"], [3, 39.5, 21, .3, "L"], [3, 41, 21, 6, "M"], [3, 49.5, 21, .3, "L"], [3, 51, 21, 5, "M"], [26.5, 28, 12.5, 8.4, "O"], [26.5, 37.6, 12.5, 8.4, "O"], [26.5, 47.2, 12.5, 8.4, "O"]],
+    }[n];
+    const rects = P.slice(1).map((r) => '<rect x="' + r[0] + '" y="' + r[1] + '" width="' + r[2] + '" height="' + r[3] + '" fill="' + F[r[4]] + '"'
+      + (r[4] === "W" ? ' stroke="#16110f" stroke-width=".5"' : r[4] === "O" ? ' stroke="rgba(255,255,255,.85)" stroke-width=".3"' : "") + "/>").join("");
+    return '<svg viewBox="0 0 42 60" aria-hidden="true"><rect width="42" height="60" fill="' + F[P[0]] + '"/>' + rects + "</svg>";
+  }
+  function buildPanels() {
+    $("designs").innerHTML = DESIGNS.map((name, i) => '<button type="button" data-design="' + (i + 1) + '">' + thumb(i + 1) + "<span>" + (i + 1) + ". " + name + "</span></button>").join("");
+    $("copies").replaceChildren(...COPIES.map((c, i) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.dataset.copy = String(i);
+      [["b", (i + 1) + ". " + c.name], ["span", plainText(c.h1 || "")], ["small", c.note || ""]].forEach((x) => {
+        if (!x[1]) return;
+        const el = document.createElement(x[0]); el.textContent = x[1]; b.appendChild(el);
+      });
+      return b;
+    }));
+    $("layouts").innerHTML = [1, 2, 3, 4].map((n) => '<div class="lg"><b>' + n + "장</b>" + LAYOUTS.filter((l) => l[1] === n).map((l) =>
+      '<button type="button" data-layout="' + l[0] + '">' + layoutThumb(l[3]) + "<span>" + l[2] + "</span></button>").join("") + "</div>").join("");
+    $("swatches").innerHTML = COLORS.map((c) => '<button type="button" data-color="' + c + '" style="background:' + c + '" title="' + c + '"></button>').join("");
+  }
+  function markPanels() {
+    const d = poster.dataset.design || "1", c = accentNow().toLowerCase();
+    $("designs").querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.design === d));
+    const lay = layoutNow(), slots = poster.querySelectorAll(".shots .shot").length;
+    $("layouts").querySelectorAll("button").forEach((b) => {
+      b.classList.toggle("on", b.dataset.layout === lay);
+      b.disabled = LAYOUTS.find((l) => l[0] === b.dataset.layout)[1] > slots;
+    });
+    $("btnLayout").hidden = !shotsBox();
+    $("btnCopy").hidden = COPIES.length < 2;
+    $("copies").querySelectorAll("button").forEach((b) => b.classList.toggle("on", parseInt(b.dataset.copy, 10) === copyNow()));
+    $("swatches").querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.color === c));
+    if (/^#[0-9a-f]{6}$/i.test(c)) $("colorPick").value = c;
+  }
+  function togglePop(id) {
+    const POPS = { popDesign: "btnDesign", popLayout: "btnLayout", popCopy: "btnCopy", popColor: "btnColor" };
+    Object.keys(POPS).forEach((p) => { $(p).hidden = p === id ? !$(p).hidden : true; });
+    const open = id && !$(id).hidden;
+    if (open) { const btn = $(POPS[id]); $(id).style.left = Math.max(8, Math.min(btn.offsetLeft, bar.clientWidth - $(id).offsetWidth - 8)) + "px"; }
+  }
+  $("btnDesign").addEventListener("click", (e) => { e.stopPropagation(); togglePop("popDesign"); });
+  $("btnColor").addEventListener("click", (e) => { e.stopPropagation(); togglePop("popColor"); });
+  $("btnLayout").addEventListener("click", (e) => { e.stopPropagation(); togglePop("popLayout"); });
+  $("btnCopy").addEventListener("click", (e) => { e.stopPropagation(); togglePop("popCopy"); });
+  $("copies").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-copy]");
+    if (!b || parseInt(b.dataset.copy, 10) === copyNow()) return;
+    if (textEl) stopText();
+    pushUndo();
+    setCopy(parseInt(b.dataset.copy, 10));
+  });
+  $("layouts").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-layout]");
+    if (!b || b.disabled || b.dataset.layout === layoutNow()) return;
+    if (textEl) stopText();
+    pushUndo();
+    setLayout(b.dataset.layout);
+  });
+  document.addEventListener("click", (e) => { if (!e.target.closest(".pop")) togglePop(null); });
+  $("designs").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-design]");
+    if (!b || b.dataset.design === poster.dataset.design) return;
+    if (textEl) stopText();
+    pushUndo();
+    setDesign(b.dataset.design);
+  });
+  $("swatches").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-color]");
+    if (!b) return;
+    pushUndo(); setAccent(b.dataset.color); markPanels(); save();
+  });
+  let pickStarted = false;
+  $("colorPick").addEventListener("input", (e) => {
+    if (!pickStarted) { pushUndo(); pickStarted = true; }
+    setAccent(e.target.value); markPanels(); save();
+  });
+  $("colorPick").addEventListener("change", () => { pickStarted = false; });
+
+  // ── 스크린샷 · 그림 ──
+  function setShot(fig, src) { fig.querySelector(".shot-img").setAttribute("src", src); fig.classList.add("has-img"); }
+  function clearShot(fig) { fig.querySelector(".shot-img").removeAttribute("src"); fig.classList.remove("has-img"); }
+  function readImage(file, keepAlpha, done) {
+    if (!file) return;
+    if (!/^image\//.test(file.type)) { toast("이미지 파일(PNG, JPG)만 넣을 수 있어요."); return; }
+    const url = URL.createObjectURL(file);
+    const im = new Image();
+    im.onload = () => {
+      const k = Math.min(1, MAX_SIDE / Math.max(im.naturalWidth, im.naturalHeight));
+      const c = document.createElement("canvas");
+      c.width = Math.max(1, Math.round(im.naturalWidth * k));
+      c.height = Math.max(1, Math.round(im.naturalHeight * k));
+      const ctx = c.getContext("2d");
+      if (!keepAlpha) { ctx.fillStyle = "white"; ctx.fillRect(0, 0, c.width, c.height); }
+      ctx.drawImage(im, 0, 0, c.width, c.height);
+      let data = c.toDataURL("image/webp", 0.92);
+      if (data.indexOf("data:image/webp") !== 0) data = c.toDataURL(keepAlpha ? "image/png" : "image/jpeg", 0.92);
+      URL.revokeObjectURL(url);
+      done(data, im.naturalWidth, im.naturalHeight);
+    };
+    im.onerror = () => { URL.revokeObjectURL(url); toast("이 그림은 열 수 없어요. PNG나 JPG로 저장해서 다시 넣어 주세요."); };
+    im.src = url;
+  }
+  function loadShot(file, fig) {
+    if (!fig || !fig.isConnected) return;
+    readImage(file, false, (data, w, h) => {
+      pushUndo(); setShot(fig, data); save();
+      if (w < 1200 && h < 1200) toast("그림이 작아서 인쇄하면 흐릴 수 있어요. 더 큰 화면으로 다시 캡처해 보세요.", 5200);
+    });
+  }
+  function pick(target) { pending = target; fileInput.value = ""; fileInput.click(); }
+  fileInput.addEventListener("change", () => {
+    const f = fileInput.files[0], t = pending;
+    pending = null;
+    if (t === "ibox") addImageBox(f); else loadShot(f, t);
+  });
+  poster.addEventListener("mouseover", (e) => { const f = e.target.closest(".shot"); if (f) active = f; });
+  poster.addEventListener("click", (e) => {
+    if (swallowClick) { swallowClick = false; return; }
+    const fig = e.target.closest(".shot");
+    if (!fig) return;
+    const tool = e.target.closest(".shot-tools button");
+    if (tool) {
+      const act = tool.dataset.act;
+      if (act === "fit") { pushUndo(); fig.dataset.fit = fig.dataset.fit === "contain" ? "cover" : "contain"; save(); }
+      if (act === "replace") pick(fig);
+      if (act === "remove") { pushUndo(); clearShot(fig); save(); }
+    } else if (e.target.closest(".shot-empty")) { active = fig; pick(fig); }
+  });
+  poster.addEventListener("dragover", (e) => { const f = e.target.closest(".shot"); if (f) { e.preventDefault(); f.classList.add("drag"); } });
+  poster.addEventListener("dragleave", (e) => { const f = e.target.closest(".shot"); if (f) f.classList.remove("drag"); });
+  poster.addEventListener("drop", (e) => {
+    const f = e.target.closest(".shot");
+    if (!f) return;
+    e.preventDefault();
+    f.classList.remove("drag");
+    loadShot(e.dataTransfer.files[0], f);
+  });
+  poster.addEventListener("dragstart", (e) => e.preventDefault());
+  addEventListener("dragover", (e) => e.preventDefault());
+  addEventListener("drop", (e) => e.preventDefault());
+  addEventListener("paste", (e) => {
+    const item = [...(e.clipboardData ? e.clipboardData.items : [])].find((i) => i.kind === "file" && /^image\//.test(i.type));
+    if (!item) return;
+    e.preventDefault();
+    const all = shotsAll();
+    if (active && !active.isConnected) active = null;
+    const target = (active && !active.classList.contains("has-img") && active) || all.find((f) => !f.classList.contains("has-img")) || active;
+    if (!target) { toast("빈 칸이 없어요. 바꿀 칸에 마우스를 올리고 붙여 넣어 주세요."); return; }
+    loadShot(item.getAsFile(), target);
+  });
+
+  // ── 선택 · 이동 · 크기 ──
+  function getT(el) {
+    const p = (el.style.translate || "").split(/\s+/);
+    return { x: parseFloat(p[0]) || 0, y: parseFloat(p[1]) || 0, s: parseFloat(el.style.scale) || 1 };
+  }
+  function setT(el, t) {
+    el.style.translate = Math.abs(t.x) < 0.5 && Math.abs(t.y) < 0.5 ? "" : t.x.toFixed(1) + "px " + t.y.toFixed(1) + "px";
+    el.style.scale = Math.abs(t.s - 1) < 0.005 ? "" : t.s.toFixed(3);
+    if (!el.getAttribute("style")) el.removeAttribute("style");
+  }
+  const hasGeom = (el) => !!(el.style.translate || el.style.scale || el.style.width || el.style.height || el.style.minHeight);
+  function clearGeom(el) {   // 옮긴 거리·배율·상자 크기를 모두 지운다
+    ["translate", "scale", "width", "height", "minHeight"].forEach((k) => { el.style[k] = ""; });
+    if (!el.getAttribute("style")) el.removeAttribute("style");
+  }
+  function select(el) { sel = el && poster.contains(el) ? el : null; drawSel(); }
+  function drawSel() {
+    if (!sel || !sel.isConnected || !editing() || sel.hasAttribute("data-hidden")) { selbox.hidden = true; return; }
+    const r = sel.getBoundingClientRect(), st = stage.getBoundingClientRect();
+    selbox.hidden = false;
+    selbox.dataset.kind = sel.dataset.box || "block";
+    selbox.style.left = r.left - st.left + "px";
+    selbox.style.top = r.top - st.top + "px";
+    selbox.style.width = r.width + "px";
+    selbox.style.height = r.height + "px";
+    selbox.classList.toggle("short", r.height < 46);     // 낮은 상자는 옆 점을 바깥으로 빼서 모서리 점과 겹치지 않게 한다
+    selbox.classList.toggle("narrow", r.width < 46);
+    // 도구 줄: 틀 위쪽에 두되, 막대에 가리면 아래쪽으로 내린다
+    const floor = bar.getBoundingClientRect().bottom + 6;
+    let y = r.top - 42;
+    if (y < floor) y = Math.min(r.bottom + 10, innerHeight - 46);
+    if (y < floor) y = floor;
+    selTools.style.top = y - r.top + "px";
+    selTools.style.left = Math.max(8 - r.left, Math.min(0, innerWidth - 12 - selTools.offsetWidth - r.left)) + "px";
+  }
+  function startDrag(e, mode, el, target) {
+    drag = { mode, el, target, x: e.clientX, y: e.clientY, t: getT(el), moved: false,
+             r: el.getBoundingClientRect(), w0: el.offsetWidth, h0: el.offsetHeight };
+  }
+  poster.addEventListener("pointerdown", (e) => {
+    if (!editing() || e.button !== 0) return;
+    if (e.target.closest(".shot-tools")) return;
+    if (textEl && textEl.contains(e.target)) return;      // 글자를 고르는 중
+    const m = e.target.closest("[data-move]");
+    if (textEl) stopText();
+    if (!m || !poster.contains(m)) { select(null); return; }
+    select(m);
+    e.preventDefault();                                    // 글자 선택·그림 끌기를 막는다
+    startDrag(e, "move", m, e.target);
+  });
+  selbox.addEventListener("pointerdown", (e) => {
+    const h = e.target.closest(".h");
+    if (!h || !sel) return;
+    e.preventDefault();
+    if (textEl) stopText();
+    startDrag(e, h.dataset.h, sel, null);
+  });
+  addEventListener("pointermove", (e) => {
+    if (!drag) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (!drag.moved) {
+      if (Math.hypot(dx, dy) < 4) return;
+      drag.moved = true;
+      pushUndo();
+    }
+    const t = drag.t, el = drag.el, m = drag.mode;
+    if (m === "move") setT(el, { x: t.x + dx / S, y: t.y + dy / S, s: t.s });
+    else {
+      // 점을 끈 쪽만 늘리고, 반대쪽 모서리(ax, ay)는 제자리에 둔다
+      const r0 = drag.r, W = m.indexOf("w") >= 0, E = m.indexOf("e") >= 0, N = m.indexOf("n") >= 0, D = m.indexOf("s") >= 0;
+      const ax = W ? r0.right : r0.left, ay = N ? r0.bottom : r0.top;
+      let s = t.s;
+      if (m.length === 2 && e.shiftKey) {
+        s = Math.max(0.25, Math.min(5, t.s * Math.hypot(e.clientX - ax, e.clientY - ay) / Math.max(8, Math.hypot(drag.x - ax, drag.y - ay))));
+      } else {
+        const k = S * t.s;
+        if (E || W) el.style.width = Math.max(30, drag.w0 + (E ? dx : -dx) / k).toFixed(1) + "px";
+        if ((N || D) && el.dataset.box !== "img") el.style[el.classList.contains("shot") ? "height" : "minHeight"] = Math.max(20, drag.h0 + (D ? dy : -dy) / k).toFixed(1) + "px";
+      }
+      setT(el, { x: t.x, y: t.y, s });
+      const r = el.getBoundingClientRect();
+      setT(el, { x: t.x + (ax - (W ? r.right : r.left)) / S, y: t.y + (ay - (N ? r.bottom : r.top)) / S, s });
+    }
+    drawSel();
+  });
+  function endDrag(e) {
+    if (!drag) return;
+    const d = drag;
+    drag = null;
+    if (d.moved) {
+      swallowClick = true;
+      setTimeout(() => { swallowClick = false; }, 0);
+      save();
+    } else if (d.mode === "move" && d.target && e && e.type === "pointerup") {
+      const t = d.target.closest("[data-edit]");
+      if (t && d.el.contains(t)) startText(t, e);
+    }
+  }
+  addEventListener("pointerup", endDrag);
+  addEventListener("pointercancel", endDrag);
+  addEventListener("scroll", drawSel, { passive: true });
+
+  selTools.addEventListener("mousedown", (e) => e.preventDefault());   // 누를 때 글 수정이 풀리지 않게
+  selTools.addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-t]");
+    if (!b || !sel) return;
+    const act = b.dataset.t, el = sel, isText = el.dataset.box === "text";
+    if (textEl && act !== "smaller" && act !== "bigger" && act !== "bold" && act !== "look" && act !== "align") stopText();
+    pushUndo();
+    if (act === "smaller" || act === "bigger") {
+      const up = act === "bigger";
+      if (isText) {
+        const pt = parseFloat(el.style.fontSize) || 24;
+        el.style.fontSize = Math.max(9, Math.min(260, Math.round(pt * (up ? 1.12 : 1 / 1.12)))) + "pt";
+      } else {
+        const t = getT(el);
+        t.s = Math.max(0.25, Math.min(5, t.s * (up ? 1.06 : 1 / 1.06)));
+        setT(el, t);
+      }
+    }
+    if (act === "bold") { if (el.hasAttribute("data-bold")) el.removeAttribute("data-bold"); else el.setAttribute("data-bold", ""); }
+    if (act === "look") el.dataset.look = String((parseInt(el.dataset.look || "1", 10) % 6) + 1);
+    if (act === "align") el.dataset.align = { left: "center", center: "right", right: "left" }[el.dataset.align || "left"];
+    if (act === "reset") clearGeom(el);
+    if (act === "hide") { el.setAttribute("data-hidden", ""); select(null); toast("숨겼습니다. 되살리려면 ‘되돌리기’나 ‘배치 처음으로’를 누르세요."); }
+    if (act === "del") { el.remove(); select(null); }
+    save();
+  });
+
+  // ── 글 수정 ──
+  function startText(el, e, fresh) {
+    if (!fresh) pushUndo();
+    textSnap = fresh ? null : el.innerHTML;
+    textEl = el;
+    el.setAttribute("contenteditable", "plaintext-only");
+    if (!el.isContentEditable) el.setAttribute("contenteditable", "true");
+    el.focus({ preventScroll: true });
+    const s = getSelection();
+    let r = null;
+    if (e && document.caretRangeFromPoint) r = document.caretRangeFromPoint(e.clientX, e.clientY);
+    else if (e && document.caretPositionFromPoint) {
+      const p = document.caretPositionFromPoint(e.clientX, e.clientY);
+      if (p) { r = document.createRange(); r.setStart(p.offsetNode, p.offset); }
+    }
+    s.removeAllRanges();
+    if (r && el.contains(r.startContainer)) { r.collapse(true); s.addRange(r); }
+    else s.selectAllChildren(el);
+    drawSel();
+  }
+  function stopText() {
+    const el = textEl;
+    if (!el) return;
+    textEl = null;
+    el.removeAttribute("contenteditable");
+    if (textSnap !== null && el.innerHTML === textSnap) undo.pop();      // 바뀐 게 없으면 되돌리기 목록에서 뺀다
+    if (el.dataset.box === "text" && !el.textContent.trim()) { el.remove(); if (sel === el) sel = null; }
+    const s = getSelection();
+    if (s) s.removeAllRanges();
+    save();
+  }
+  poster.addEventListener("focusout", (e) => {
+    if (textEl && e.target === textEl) setTimeout(() => { if (textEl && document.activeElement !== textEl) stopText(); }, 0);
+  });
+  poster.addEventListener("input", save);
+  poster.addEventListener("paste", (e) => {
+    const el = e.target.closest ? e.target.closest("[data-edit]") : null;
+    if (!el || !e.clipboardData || !e.clipboardData.getData("text/plain")) return;
+    e.preventDefault();   // 서식 없이 글자만 붙인다
+    const text = e.clipboardData.getData("text/plain");
+    document.execCommand("insertText", false, el.matches("h1,.tbox") ? text : text.replace(/\s*\n\s*/g, " "));
+  });
+  function setEditing(on) {
+    if (!on) { if (textEl) stopText(); sel = null; }
+    root.classList.toggle("editing", on);
+    btnEdit.classList.toggle("on", on);
+    subbar.hidden = !on;
+    drawSel();
+  }
+  btnEdit.addEventListener("click", () => {
+    const on = !editing();
+    setEditing(on);
+    if (on) toast("끌면 옮겨지고, 한 번 누르면 글을 고칠 수 있어요. 다 고치면 ‘글·배치 수정’을 한 번 더 누릅니다.", 5200);
+  });
+
+  // ── 글상자 · 그림 더하기 ──
+  function viewCenter() {
+    const r = poster.getBoundingClientRect(), top = Math.max(r.top, bar.getBoundingClientRect().bottom), bottom = Math.min(r.bottom, innerHeight);
+    return { x: ((Math.max(r.left, 0) + Math.min(r.right, innerWidth)) / 2 - r.left) / S, y: ((top + bottom) / 2 - r.top) / S };
+  }
+  function addTextBox() {
+    setEditing(true);
+    if (textEl) stopText();
+    pushUndo();
+    const mm = poster.offsetWidth / 420, c = viewCenter(), w = 150 * mm;
+    const el = document.createElement("div");
+    el.className = "tbox";
+    el.setAttribute("data-move", "");
+    el.dataset.box = "text";
+    el.dataset.edit = "tb" + Date.now().toString(36);
+    el.textContent = "글을 입력하세요";
+    el.style.left = (c.x - w / 2).toFixed(1) + "px";
+    el.style.top = (c.y - 8 * mm).toFixed(1) + "px";
+    el.style.width = w.toFixed(1) + "px";
+    el.style.fontSize = "24pt";
+    poster.append(el);
+    select(el);
+    startText(el, null, true);
+    save();
+  }
+  function addImageBox(file) {
+    readImage(file, true, (data, w, h) => {
+      setEditing(true);
+      pushUndo();
+      const mm = poster.offsetWidth / 420, c = viewCenter(), bw = Math.min(120, Math.max(40, w / 12)) * mm;
+      const el = document.createElement("div");
+      el.className = "ibox";
+      el.setAttribute("data-move", "");
+      el.dataset.box = "img";
+      el.style.left = (c.x - bw / 2).toFixed(1) + "px";
+      el.style.top = (c.y - (bw * h / w) / 2).toFixed(1) + "px";
+      el.style.width = bw.toFixed(1) + "px";
+      const im = document.createElement("img");
+      im.alt = "";
+      im.src = data;
+      el.append(im);
+      poster.append(el);
+      im.onload = drawSel;
+      select(el);
+      save();
+    });
+  }
+  $("btnAddText").addEventListener("click", addTextBox);
+  $("btnAddImg").addEventListener("click", () => pick("ibox"));
+  $("btnUndo").addEventListener("click", doUndo);
+  $("btnRedo").addEventListener("click", doRedo);
+  $("btnLayoutReset").addEventListener("click", () => {
+    if (textEl) stopText();
+    pushUndo();
+    poster.querySelectorAll("[data-move]:not([data-box])").forEach((el) => { el.removeAttribute("data-hidden"); clearGeom(el); });
+    select(null);
+    save();
+  });
+
+  // ── 자판 ──
+  addEventListener("keydown", (e) => {
+    const mod = e.metaKey || e.ctrlKey, key = e.key;
+    if (textEl) {
+      if (key === "Escape") { e.preventDefault(); stopText(); }
+      else if (key === "Enter" && !textEl.matches("h1,.tbox")) e.preventDefault();
+      return;
+    }
+    if (e.target.closest && e.target.closest("input,textarea,select")) return;
+    if (mod && key.toLowerCase() === "z") { e.preventDefault(); if (e.shiftKey) doRedo(); else doUndo(); return; }
+    if (mod && key.toLowerCase() === "y") { e.preventDefault(); doRedo(); return; }
+    if (!editing() || !sel || mod) return;
+    const dir = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[key];
+    if (dir) {
+      e.preventDefault();
+      if (Date.now() - lastNudge > 900) pushUndo();
+      lastNudge = Date.now();
+      const t = getT(sel), step = e.shiftKey ? 19 : 1.9;      // 약 5mm / 0.5mm
+      setT(sel, { x: t.x + dir[0] * step, y: t.y + dir[1] * step, s: t.s });
+      save();
+    } else if ((key === "Delete" || key === "Backspace") && sel.dataset.box) {
+      e.preventDefault(); pushUndo(); sel.remove(); select(null); save();
+    } else if (key === "Escape") select(null);
+  });
+
+  // ── PDF 저장 · 완성본 내려받기 ──
+  $("btnPdf").addEventListener("click", () => {
+    setEditing(false);
+    if (root.dataset.emptySlots !== "0" && !confirm("아직 비어 있는 스크린샷 칸이 있습니다. 그대로 PDF를 만들까요?")) return;
+    toast("인쇄 창에서 대상 ‘PDF로 저장’ · 여백 ‘없음’ · ‘배경 그래픽’ 체크를 확인하세요. (크롬·엣지 권장)", 7000);
+    setTimeout(() => print(), 250);
+  });
+  $("btnSave").addEventListener("click", () => {
+    setEditing(false);
+    togglePop(null);
+    const clone = root.cloneNode(true);
+    const q = (s) => clone.querySelector(s);
+    clone.dataset.rev = String(Date.now());
+    clone.classList.remove("bare", "editing");
+    clone.removeAttribute("data-overflow");
+    clone.removeAttribute("data-empty-slots");
+    q("#poster").removeAttribute("style");
+    q("#stage").removeAttribute("style");
+    q("#toast").className = "toast";
+    q("#toast").textContent = "";
+    q("#selbox").hidden = true;
+    q("#selbox").removeAttribute("style");
+    q("#selTools").removeAttribute("style");
+    q("#designs").innerHTML = "";
+    q("#swatches").innerHTML = "";
+    clone.querySelectorAll(".drag").forEach((el) => el.classList.remove("drag"));
+    clone.querySelectorAll("[contenteditable]").forEach((el) => el.removeAttribute("contenteditable"));
+    clone.querySelectorAll("script[data-lib]").forEach((el) => el.remove());
+    const blob = new Blob(["<!DOCTYPE html>\n" + clone.outerHTML], { type: "text/html;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = (document.title.replace(/[\\/:*?"<>|]+/g, " ").trim() || "poster") + ".html";
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    toast("내려받은 HTML 파일 하나에 스크린샷·테마·고친 글이 모두 들어 있습니다. 이 파일을 그대로 전달하세요.", 6000);
+  });
+  // ── PPTX 로 받기 ──
+  // 화면에 그려진 위치·크기·색을 읽어 글상자·도형·그림으로 옮긴다. 파워포인트에서 하나씩 고칠 수 있다.
+  // 그림자·모눈 같은 꾸밈은 빠지고, 글꼴이 PC 에 없으면 다른 글꼴로 보여 줄바꿈이 달라질 수 있다.
+  const PPTX_LIB = "https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js";
+  function loadPptxLib() {
+    return new Promise((resolve, reject) => {
+      if (window.PptxGenJS) return resolve();
+      const el = document.createElement("script");
+      el.src = PPTX_LIB;
+      el.dataset.lib = "pptx";
+      el.onload = () => (window.PptxGenJS ? resolve() : reject(new Error("PptxGenJS missing")));
+      el.onerror = () => { el.remove(); reject(new Error("load failed")); };
+      document.head.append(el);
+    });
+  }
+  const colorCache = new Map(), colorCtx = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
+  function parseColor(str) {   // 어떤 CSS 색 표기든(rgb, oklch, oklab, color-mix 결과) 1px 캔버스에 칠해 RGBA 로 읽는다
+    if (!str || str === "transparent") return null;
+    if (colorCache.has(str)) return colorCache.get(str);
+    colorCtx.clearRect(0, 0, 1, 1);
+    colorCtx.fillStyle = "transparent";
+    colorCtx.fillStyle = str;
+    colorCtx.fillRect(0, 0, 1, 1);
+    const d = colorCtx.getImageData(0, 0, 1, 1).data, c = d[3] ? { r: d[0], g: d[1], b: d[2], a: d[3] / 255 } : null;
+    colorCache.set(str, c);
+    return c;
+  }
+  const hex = (c) => [c.r, c.g, c.b].map((v) => Math.round(Math.max(0, Math.min(255, v))).toString(16).padStart(2, "0")).join("").toUpperCase();
+  function buildPptx() {
+    const pptx = new window.PptxGenJS();
+    const pr = poster.getBoundingClientRect();
+    const IN = (px) => px / S / 96;                      // 화면 px → 인치
+    pptx.defineLayout({ name: "A2P", width: poster.offsetWidth / 96, height: poster.offsetHeight / 96 });
+    pptx.layout = "A2P";
+    pptx.title = document.title;
+    const slide = pptx.addSlide();
+    const paper = parseColor(getComputedStyle(poster).backgroundColor) || { r: 255, g: 255, b: 255, a: 1 };
+    slide.background = { color: hex(paper) };
+    const INLINE = /^inline/;
+    const box = (r) => ({ x: IN(r.left - pr.left), y: IN(r.top - pr.top), w: IN(r.width), h: IN(r.height) });
+    const scaleOf = (el) => { let k = 1; for (let n = el; n && n !== poster; n = n.parentElement) k *= parseFloat(n.style.scale) || 1; return k; };
+    const behind = (el) => {
+      for (let n = el; n && n !== poster; n = n.parentElement) { const c = parseColor(getComputedStyle(n).backgroundColor); if (c && c.a > 0.9) return c; }
+      return paper;
+    };
+    const solid = (c, el) => { if (!c) return paper; if (c.a >= 0.99) return c; const b = behind(el); return { r: c.r * c.a + b.r * (1 - c.a), g: c.g * c.a + b.g * (1 - c.a), b: c.b * c.a + b.b * (1 - c.a), a: 1 }; };
+    const used = new Set();                              // 이 파일에 쓰인 글꼴 이름(안내문에 적는다)
+    const face = (ff) => { let f = (ff || "").split(",")[0].trim().replace(/^["']|["']$/g, ""); f = f === "Pretendard Variable" ? "Pretendard" : f || "Pretendard"; used.add(f); return f; };
+
+    // 배경·테두리 → 도형
+    function addBox(r, cs, el) {
+      const bg = parseColor(cs.backgroundColor), hasBg = bg && bg.a > 0.03, kk = scaleOf(el), b = box(r);
+      const sides = ["Top", "Right", "Bottom", "Left"].map((n) => {
+        const w = parseFloat(cs["border" + n + "Width"]) || 0, st = cs["border" + n + "Style"], c = parseColor(cs["border" + n + "Color"]);
+        return w > 0 && st !== "none" && st !== "hidden" && c && c.a > 0.05 ? { w, st, c } : { w: 0 };
+      });
+      const uniform = sides[0].w > 0 && sides.every((x) => x.w === sides[0].w);
+      if (!hasBg && !sides.some((x) => x.w > 0)) return;
+      const rv = cs.borderTopLeftRadius || "0";
+      const rad = Math.min(/%/.test(rv) ? Math.min(b.w, b.h) * parseFloat(rv) / 100 : (parseFloat(rv) || 0) * kk / 96, Math.min(b.w, b.h) / 2);
+      const lineOf = (x) => ({ color: hex(solid(x.c, el)), width: Math.max(0.25, x.w * kk * 0.75), dashType: x.st === "dashed" ? "dash" : x.st === "dotted" ? "sysDot" : "solid" });
+      if (hasBg || uniform) {
+        const round = rad >= Math.min(b.w, b.h) / 2 - 0.004 && Math.abs(b.w - b.h) < 0.03;
+        const o = { x: b.x, y: b.y, w: b.w, h: b.h };
+        if (hasBg) o.fill = { color: hex(bg), transparency: Math.round((1 - bg.a) * 100) };
+        if (uniform) o.line = lineOf(sides[0]);
+        if (!round && rad > 0.01) o.rectRadius = rad;
+        const sh = /^(rgba?\([^)]+\)|color\([^)]+\))\s+(-?[\d.]+)px\s+(-?[\d.]+)px\s+([\d.]+)px/.exec(cs.boxShadow || ""), sc = sh && parseColor(sh[1]);
+        if (sc && sc.a > 0.03 && (+sh[2] || +sh[3] || +sh[4])) {      // 첫 그림자만 옮긴다
+          o.shadow = { type: "outer", color: hex(sc), opacity: Math.round(sc.a * 100) / 100, blur: Math.min(100, +sh[4] * kk * 0.75),
+                       offset: Math.min(200, Math.hypot(+sh[2], +sh[3]) * kk * 0.75), angle: Math.round((Math.atan2(+sh[3], +sh[2]) * 180 / Math.PI + 360) % 360) };
+        }
+        slide.addShape(round ? "ellipse" : rad > 0.01 ? "roundRect" : "rect", o);
+      }
+      if (!uniform) sides.forEach((x, i) => {
+        if (!x.w) return;
+        const half = IN(x.w * kk * S) / 2;
+        const o = i === 0 ? { x: b.x, y: b.y + half, w: b.w, h: 0 } : i === 2 ? { x: b.x, y: b.y + b.h - half, w: b.w, h: 0 }
+                : i === 1 ? { x: b.x + b.w - half, y: b.y, w: 0, h: b.h } : { x: b.x + half, y: b.y, w: 0, h: b.h };
+        o.line = lineOf(x);
+        slide.addShape("line", o);
+      });
+    }
+    // 꾸밈용 ::before / ::after (색 띠, 작은 막대)
+    function pseudo(el, which) {
+      const cs = getComputedStyle(el, which);
+      if (!cs.content || cs.content === "none" || cs.content === "normal" || cs.display === "none") return;
+      const bg = parseColor(cs.backgroundColor);
+      if (!bg || bg.a < 0.03) return;
+      const kk = scaleOf(el), w = (parseFloat(cs.width) || 0) * kk * S, h = (parseFloat(cs.height) || 0) * kk * S;
+      if (!(w > 0 && h > 0)) return;
+      const r = el.getBoundingClientRect();
+      let left = r.left, top = r.top;
+      if (el !== poster) {
+        if (which === "::before") { left = r.left + (parseFloat(getComputedStyle(el).paddingLeft) || 0) * kk * S; top = r.top + (r.height - h) / 2; }
+        else { left = r.left + (r.width - w) / 2; top = r.bottom - h; }
+      }
+      addBox({ left, top, width: w, height: h }, cs, el);
+    }
+    // 글 → 글상자 (굵기·색이 다른 부분은 조각으로 나눈다)
+    function runsOf(el, cs, kk) {
+      const runs = [], pre = /^pre/.test(cs.whiteSpace);
+      const opt = (c, node) => ({ color: hex(solid(parseColor(c.color), node)), bold: (parseInt(c.fontWeight, 10) || 400) >= 600, fontSize: Math.round(parseFloat(c.fontSize) * kk * 7.5) / 10, fontFace: face(c.fontFamily) });
+      const push = (text, c, node) => {
+        if (!pre) text = text.replace(/\s+/g, " ");
+        text.split("\n").forEach((part, i, all) => {
+          if (i > 0 && runs.length) runs[runs.length - 1].options.breakLine = true;
+          if (part || all.length > 1) runs.push({ text: part, options: opt(c, node) });
+        });
+      };
+      (function inline(node, c) {
+        node.childNodes.forEach((n) => {
+          if (n.nodeType === 3) return push(n.nodeValue, c, node);
+          if (n.nodeType !== 1) return;
+          const nc = getComputedStyle(n);
+          if (nc.display === "none") return;
+          if (n.tagName === "BR") { if (runs.length) runs[runs.length - 1].options.breakLine = true; return; }
+          const bc = getComputedStyle(n, "::before"), m = /^"(.+)"$/.exec(bc.content || "");
+          if (m) runs.push({ text: m[1] + " ", options: Object.assign(opt(nc, n), { color: hex(solid(parseColor(bc.color), n)) }) });
+          inline(n, nc);
+        });
+      })(el, cs);
+      while (runs.length && !runs[0].text.trim() && !runs[0].options.breakLine) runs.shift();
+      while (runs.length && !runs[runs.length - 1].text.trim()) runs.pop();
+      if (runs.length) { runs[0].text = runs[0].text.replace(/^\s+/, ""); const z = runs[runs.length - 1]; z.text = z.text.replace(/\s+$/, ""); delete z.options.breakLine; }
+      return runs;
+    }
+    function addTextEl(el, cs, wrap) {
+      const kk = scaleOf(el), runs = runsOf(el, cs, kk);
+      if (!runs.length) return;
+      el.querySelectorAll("*").forEach((n) => {            // 글 중간에 깔린 바탕색(강조 상자)은 줄마다 네모로 옮긴다
+        const nc = getComputedStyle(n), bg = parseColor(nc.backgroundColor);
+        if (!INLINE.test(nc.display) || !bg || bg.a < 0.03) return;
+        [...n.getClientRects()].forEach((q) => { if (q.width > 1 && q.height > 1) slide.addShape("rect", Object.assign({ fill: { color: hex(bg), transparency: Math.round((1 - bg.a) * 100) } }, box(q))); });
+      });
+      const fs = parseFloat(cs.fontSize) * kk, lh = cs.lineHeight === "normal" ? fs * 1.2 : parseFloat(cs.lineHeight) * kk;
+      const r = el.getBoundingClientRect();
+      let left = r.left, top = r.top, width = r.width, height = r.height;
+      const center = /flex/.test(cs.display) && cs.justifyContent === "center";
+      if (INLINE.test(cs.display)) { if (wrap) { left = wrap.left; width = wrap.width; } }
+      else if (!center) {
+        const g = (k) => (parseFloat(cs[k]) || 0) * kk * S;
+        left += g("paddingLeft") + g("borderLeftWidth"); top += g("paddingTop") + g("borderTopWidth");
+        width -= g("paddingLeft") + g("paddingRight") + g("borderLeftWidth") + g("borderRightWidth");
+        height -= g("paddingTop") + g("paddingBottom") + g("borderTopWidth") + g("borderBottomWidth");
+      }
+      const lines = Math.max(1, Math.round(height / S / lh)), breaks = runs.filter((x) => x.options.breakLine).length;
+      const single = lines === 1 && !breaks, fixed = lines <= breaks + 1;      // fixed: 저절로 넘어간 줄이 없다 → 상자를 넉넉히 넓혀 줄이 바뀌지 않게 한다
+      const sp = (parseFloat(cs.letterSpacing) || 0) * kk * 0.75;
+      const align = center ? "center" : ({ center: "center", right: "right", end: "right" }[cs.textAlign] || "left");
+      const o = { x: IN(left - pr.left), y: IN(top - pr.top), w: IN(width), h: IN(height), margin: 0, fontFace: face(cs.fontFamily), fontSize: Math.round(fs * 7.5) / 10,
+                  lang: "ko-KR", align, valign: single || center ? "middle" : "top", wrap: !fixed };
+      const extra = fixed ? o.w * 0.1 + fs / 96 * 0.6 : o.w * 0.015;         // 글꼴 차이로 글자 폭이 조금 달라도 넘치지 않게
+      o.w += extra;
+      if (align === "center") o.x -= extra / 2; else if (align === "right") o.x -= extra;
+      if (!single) o.lineSpacing = Math.round(lh * 7.5) / 10;      // 줄 간격을 화면과 같은 pt 로 고정
+      if (Math.abs(sp) >= 0.05) o.charSpacing = Math.round(sp * 100) / 100;
+      slide.addText(runs, o);
+    }
+    // 스크린샷: 칸에 보이는 부분만 잘라 넣는다. 빈 칸은 자리 표시만 남긴다
+    function shotFrame(frame, cs, r) {
+      const fig = frame.closest(".shot"), b = box(r);
+      if (!fig.classList.contains("has-img")) {
+        addBox(r, cs, frame);
+        const em = frame.querySelector(".shot-empty");
+        if (em) addBox(em.getBoundingClientRect(), getComputedStyle(em), em);
+        const st = frame.querySelector(".shot-empty strong");
+        if (st) { const sc = getComputedStyle(st); slide.addText(st.textContent.trim() + " (스크린샷 자리)", Object.assign({ align: "center", valign: "middle", margin: 0, fontFace: face(sc.fontFamily), fontSize: Math.round(parseFloat(sc.fontSize) * scaleOf(frame) * 7.5) / 10, lang: "ko-KR", bold: true, color: hex(solid(parseColor(sc.color), frame)) }, b)); }
+        return;
+      }
+      const img = fig.querySelector(".shot-img"), nw = img.naturalWidth, nh = img.naturalHeight;
+      if (!nw || !nh) return;
+      const fw = frame.clientWidth, fh = frame.clientHeight, c = document.createElement("canvas"), ctx = c.getContext("2d");
+      if (fig.dataset.fit === "contain") {
+        c.width = Math.min(2400, Math.max(nw, 800)); c.height = Math.round(c.width * fh / fw);
+        ctx.fillStyle = "#" + hex(solid(parseColor(cs.backgroundColor), frame)); ctx.fillRect(0, 0, c.width, c.height);
+        const k = Math.min(c.width / nw, c.height / nh);
+        ctx.drawImage(img, (c.width - nw * k) / 2, (c.height - nh * k) / 2, nw * k, nh * k);
+      } else {
+        const k = Math.max(fw / nw, fh / nh), sw = fw / k, sh = fh / k;
+        c.width = Math.round(Math.min(2400, sw)); c.height = Math.round(c.width * fh / fw);
+        ctx.drawImage(img, (nw - sw) / 2, 0, sw, sh, 0, 0, c.width, c.height);
+      }
+      slide.addImage(Object.assign({ data: c.toDataURL("image/jpeg", 0.9) }, b));
+    }
+    function imageBox(el, r) {
+      const img = el.querySelector("img");
+      if (!img || !img.naturalWidth) return;
+      const k = Math.min(1, 2400 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas");
+      c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      slide.addImage(Object.assign({ data: c.toDataURL("image/png") }, box(img.getBoundingClientRect())));
+    }
+    (function walk(el) {
+      const cs = getComputedStyle(el);
+      if (cs.display === "none" || cs.visibility === "hidden") return;
+      const r = el.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      if (el.classList.contains("shot-frame")) return shotFrame(el, cs, r);
+      if (el.classList.contains("ibox")) return imageBox(el, r);
+      if (el === poster) { pseudo(el, "::after"); pseudo(el, "::before"); }       // 바탕에 깔리는 띠가 먼저
+      else { addBox(r, cs, el); pseudo(el, "::before"); }
+      const kids = [...el.children].filter((c) => c.tagName !== "BR");
+      const leaf = el !== poster && el.textContent.trim() && kids.every((c) => { const d = getComputedStyle(c).display; return d === "none" || INLINE.test(d); });
+      if (leaf) addTextEl(el, cs);
+      else {
+        const g = (k) => (parseFloat(cs[k]) || 0) * scaleOf(el) * S;
+        const wrap = { left: r.left + g("paddingLeft") + g("borderLeftWidth"), width: r.width - g("paddingLeft") - g("paddingRight") - g("borderLeftWidth") - g("borderRightWidth") };
+        kids.forEach((c) => {
+          const cc = getComputedStyle(c);
+          if (INLINE.test(cc.display) && c.tagName !== "IMG") { if (c.textContent.trim()) addTextEl(c, cc, wrap); }
+          else walk(c);
+        });
+      }
+      if (el !== poster) pseudo(el, "::after");
+    })(poster);
+    return { pptx, fonts: [...used].filter((f) => !/mono|menlo|consolas/i.test(f)) };
+  }
+  $("btnPptx").addEventListener("click", async () => {
+    setEditing(false);
+    togglePop(null);
+    toast("PPTX 파일을 만드는 중입니다…", 30000);
+    try {
+      await loadPptxLib();
+      if (document.fonts && document.fonts.ready) await document.fonts.ready;
+      const out = buildPptx();
+      await out.pptx.writeFile({ fileName: (document.title.replace(/[\\/:*?"<>|]+/g, " ").trim() || "poster") + ".pptx" });
+      toast("PPTX로 받았습니다. 글상자·도형·그림으로 옮긴 것이라 줄바꿈과 간격이 조금 다를 수 있습니다. 쓰인 글꼴: " + out.fonts.join(", ") + ". PC에 없으면 다른 글꼴로 보이니 [글꼴 받기]로 받아 설치해 주세요.", 12000);
+    } catch (err) {
+      console.error(err);
+      toast("PPTX를 만들지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.", 6000);
+    }
+  });
+  // ── 글꼴 받기 ──
+  // PPTX 는 글꼴을 품지 못한다. 그래서 지금 디자인에 쓰인 글꼴의 설치용 파일(무료, SIL OFL)을 zip 으로 묶어 준다.
+  const GF = "https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/", GF2 = "https://raw.githubusercontent.com/google/fonts/main/ofl/";
+  const PT = "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/public/static/";
+  const FONT_FILES = {
+    "Pretendard": [PT + "Pretendard-Regular.otf", PT + "Pretendard-Bold.otf"],
+    "Gothic A1": ["gothica1/GothicA1-Regular.ttf", "gothica1/GothicA1-Bold.ttf"],
+    "Hahmlet": ["hahmlet/Hahmlet[wght].ttf"],
+    "Noto Serif KR": ["notoserifkr/NotoSerifKR[wght].ttf"],
+    "Gowun Batang": ["gowunbatang/GowunBatang-Regular.ttf", "gowunbatang/GowunBatang-Bold.ttf"],
+    "Gowun Dodum": ["gowundodum/GowunDodum-Regular.ttf"],
+    "Black Han Sans": ["blackhansans/BlackHanSans-Regular.ttf"],
+    "Jua": ["jua/Jua-Regular.ttf"],
+    "IBM Plex Sans KR": ["ibmplexsanskr/IBMPlexSansKR-Regular.ttf", "ibmplexsanskr/IBMPlexSansKR-Bold.ttf"],
+  };
+  function fontsInUse() {      // 포스터에 실제로 쓰인 글꼴 이름(각 요소의 첫 번째 글꼴)
+    const used = new Set();
+    [poster, ...poster.querySelectorAll("*")].forEach((el) => {
+      if (!el.textContent.trim()) return;
+      let f = getComputedStyle(el).fontFamily.split(",")[0].trim().replace(/^["']|["']$/g, "");
+      if (f === "Pretendard Variable") f = "Pretendard";
+      if (FONT_FILES[f]) used.add(f);
+    });
+    return [...used];
+  }
+  async function fetchFont(path) {
+    const urls = /^https:/.test(path) ? [path] : [GF + encodeURI(path), GF2 + encodeURI(path)];
+    for (const u of urls) {
+      try { const r = await fetch(u); if (r.ok) return await r.arrayBuffer(); } catch (err) { /* 다음 주소로 */ }
+    }
+    throw new Error("font fetch failed: " + path);
+  }
+  $("btnFonts").addEventListener("click", async () => {
+    togglePop(null);
+    const names = fontsInUse();
+    toast("글꼴을 모으는 중입니다: " + names.join(", ") + " (큰 글꼴은 조금 걸립니다)", 60000);
+    try {
+      await loadPptxLib();                                  // 이 묶음에 zip 을 만드는 JSZip 이 함께 들어 있다
+      if (!window.JSZip) throw new Error("JSZip missing");
+      const zip = new window.JSZip();
+      for (const name of names) {
+        for (const path of FONT_FILES[name]) zip.file(name + "/" + path.split("/").pop(), await fetchFont(path));
+      }
+      zip.file("설치 방법.txt", [
+        "포스터 글꼴 설치 방법", "",
+        "이 묶음: " + names.join(", "), "",
+        "윈도우: 폴더 안의 글꼴 파일(.ttf, .otf)을 모두 고른 뒤 마우스 오른쪽 버튼 > 설치",
+        "맥: 글꼴 파일을 두 번 눌러 '서체 설치'", "",
+        "설치한 뒤 파워포인트를 완전히 껐다가 다시 열면 PPTX 가 포스터 화면과 같은 글꼴로 보입니다.",
+        "모두 무료 글꼴입니다(SIL Open Font License). 출처: Google Fonts, Pretendard(orioncactus).",
+      ].join("\r\n"));
+      const blob = await zip.generateAsync({ type: "blob" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "포스터-글꼴-" + (DESIGNS[(parseInt(poster.dataset.design, 10) || 1) - 1] || "테마").replace(/\s+/g, "") + ".zip";
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+      toast("글꼴 묶음을 받았습니다(" + names.join(", ") + "). 압축을 풀어 설치한 뒤 파워포인트를 다시 열어 주세요. 안에 설치 방법이 들어 있습니다.", 12000);
+    } catch (err) {
+      console.error(err);
+      toast("글꼴을 받지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.", 6000);
+    }
+  });
+  btnZoom.addEventListener("click", () => {
+    actual = !actual;
+    btnZoom.textContent = actual ? "화면에 맞춤" : "실제 크기로";
+    fit();
+  });
+  $("btnReset").addEventListener("click", () => {
+    if (!confirm("넣은 스크린샷, 고친 글, 바꾼 테마와 이미지 배치, 글 내용을 모두 지우고 처음 상태로 돌아갈까요?")) return;
+    const done = () => location.reload();
+    if (!db) return done();
+    const tx = db.transaction("state", "readwrite");
+    tx.objectStore("state").delete(KEY);
+    tx.oncomplete = done;
+    tx.onerror = done;
+  });
+
+  addEventListener("resize", fit);
+  buildPanels();
+  if (root.dataset.accent) setAccent(root.dataset.accent);
+  fit();
+  refresh();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fit(); refresh(); });
+  if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener("loadingdone", () => { fit(); refresh(); });   // 디자인을 바꿔 새 글꼴이 온 뒤
+  openDb().then((d) => { db = d; return dbGet(); }).then((state) => {
+    restore(state);
+    // 미리보기·검사용: ?design=3 처럼 주면 저장하지 않고 그 디자인으로만 보여 준다
+    const forced = parseInt(query.get("design"), 10);
+    if (forced >= 1 && forced <= DESIGNS.length) poster.dataset.design = String(forced);
+    if (query.get("layout")) setLayout(query.get("layout"), true);   // ?layout=quad 도 같은 용도
+    if (query.get("copy")) setCopy(parseInt(query.get("copy"), 10) - 1, true);   // ?copy=2 는 두 번째 글 내용
+    markPanels(); fit(); refresh();
+  });
+})();
+</script>
+</body>
+</html>
